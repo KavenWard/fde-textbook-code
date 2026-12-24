@@ -1,0 +1,45 @@
+# 故障工单导出的数据契约（0.1.0，草拟）：结构、质量规则、交付约定、支持。
+# 契约写的是约定，不是对现状的描述；当前导出违反哪些条款，由 contract.py 逐条报告。
+contract: trouble_tickets_export
+version: 0.1.0
+status: 草拟                       # 业务含义待Tom认定，访问级别待David认定
+source: {system: 故障工单系统, table: trouble_tickets, format: csv}
+fields:
+  - name: ticket_id
+    type: string
+    key: true
+    pattern: '^TT-\d{10}$'
+    meaning: 工单编号，在一次导出中只出现一次
+  - name: site_ref
+    type: string
+    required: true
+    pattern: '^HZ-S-[ESWN]-\d{4}$'
+    pattern_severity: warn         # 第14章归一之前，非标准写法接收并标记
+    meaning: 工单所在站点，标准写法为台账中的站点编号
+  - name: ne_id
+    type: string
+    required: true
+    pattern: '^NE-(BBU|RRU|TRN|PWR|ACU|MWX)-\d{6}$'
+    meaning: 工单涉及的网元编号，类型须是台账类型表中已登记的类型
+  - name: status
+    type: string
+    required: true
+    allowed: [新建, 处理中, 已解决, 已关闭]
+    legacy: [已完成]               # 已停用的旧取值，接收并标记，映射见第10章
+    meaning: 工单状态；“已解决”的含义待Tom认定
+  - name: opened_at
+    type: timestamp
+    format: "%Y-%m-%d %H:%M"
+    required: true
+    meaning: 开单时刻，时限起点的候选之一；另一候选（电话通知时刻）导出中没有对应字段
+  - name: closed_at
+    type: timestamp
+    format: "%Y-%m-%d %H:%M"
+    required_when: {field: status, in: [已关闭, 已完成]}
+    not_before: opened_at
+    meaning: 关闭时刻
+quality:
+  - {rule: unique, field: ticket_id}
+sla: {export_time: 写入文件名, schedule: 待David确认}   # 导出时点供判断新鲜度
+support:
+  contact: 信息技术部（待指定接口岗位）

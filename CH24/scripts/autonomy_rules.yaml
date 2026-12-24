@@ -1,0 +1,20 @@
+# autonomy_rules.yaml：自主程度升降规则示例（数值为示意，由结果责任人在《采纳计划》中认定）
+capability: ticket_check        # 按业务能力分别设级
+action_class: reversible        # read / reversible / irreversible
+level: L1
+upgrade_to_L2:
+  event: 建议模式运行满4周
+  threshold:
+    eval_margin: 0.03           # 评估集余量不低于
+    n_valid: 150                # 有效任务数不少于
+    correction_rate: 0.30       # 更正率不高于
+    over_upper: 0.35            # 过度依赖率区间上限不高于
+  checks: [rollback_drill, review_capacity]
+  judge: Tom
+  action: 升一级并通知复核者
+downgrade:
+  - {event: 硬失败, threshold: 1, judge: 系统, action: 降一级并转人工}
+  - {event: 更正率, threshold: 0.40, judge: 系统, action: 降一级}
+  - {event: 漂移告警, threshold: 触发, judge: 值班人员, action: 降一级并查明原因}
+  - {event: 复核积压天数, threshold: 2, judge: Alice, action: 降一级并补充复核人手}
+recover: {clear_periods: 3, judge: Tom}

@@ -1,0 +1,40 @@
+# adoption_plan.yaml：采纳计划0.1版（合众通信，数值为示意，待Tom认定）
+version: 0.1
+status: 待认定
+owner: Tom
+pilot:
+  unit: 一个值班班次（早班）
+  capability: ticket_check
+  period_weeks: 4
+  users: 8
+  expected_tasks: 540            # 4周约20个班次，每班次约27张工单
+  annotated_sample: 120          # 抽样标注的建议数（含植入）
+  wrong_rate: 0.10               # 预计错误建议占比
+  over_rate: 0.40                # 预计的过度依赖率，仅用于估算区间宽度
+success:
+  - {metric: user_adoption, op: ">=", value: 0.60, judge: Alice}
+  - {metric: correction_rate, op: "<=", value: 0.35, judge: Tom}
+  - {metric: over_reliance_upper, op: "<=", value: 0.35, judge: Tom}
+  - {metric: support_per_100_users, op: "<=", value: 10, judge: Alice}
+autonomy:
+  level: L1
+  action_class: reversible
+  target_level: L2
+  rules_file: autonomy_rules.yaml
+support:
+  channels:
+    - {name: 一线答疑, owner: Alice, response_hours: 4}
+    - {name: 二线工程, owner: David, response_hours: 48}
+comms:
+  cadence_days: 7
+  change_notice: 启用、级别变化、规则变化前发出
+rollback:
+  trigger: 硬失败1次，或更正率高于0.40
+  action: 关闭建议入口，回到人工核对
+  owner: Alice
+review:
+  cycle_weeks: 2
+  decisions: [expand, keep, downgrade]
+data_use:
+  individual_assessment: false
+  retention_days: 180            # 由David确认

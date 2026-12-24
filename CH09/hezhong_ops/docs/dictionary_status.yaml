@@ -1,0 +1,12 @@
+# 数据字典的业务元数据：负责角色与确认状态。技术元数据（类型、取值、约束）由 build_dictionary.py 从契约生成。
+# state 取值：待确认、已确认。已确认的条目带 confirmed_digest（确认时的定义摘要）；
+# 契约中该字段的定义之后改变时，字典自动把状态显示为“待复核”。
+# 首版没有任何一项经过负责方确认，全部为待确认。
+version: "0.1"
+fields:
+  trouble_tickets.ticket_id: {owner: 信息技术部, state: 待确认}
+  trouble_tickets.site_ref:  {owner: 信息技术部, state: 待确认, note: 写法归一在第14章}
+  trouble_tickets.ne_id:     {owner: 信息技术部, state: 待确认}
+  trouble_tickets.status:    {owner: Tom, state: 待确认, note: 已解决的含义待认定（D2）}
+  trouble_tickets.opened_at: {owner: Emma, state: 待确认, note: 时限起点候选之一（D8）}
+  trouble_tickets.closed_at: {owner: Tom, state: 待确认}

@@ -1,0 +1,10 @@
+# Shared dependencies across the chapter examples.
+PyYAML
+pytest
+numpy
+scipy
+statsmodels
+sqlglot
+psycopg2-binary
+# IANA time zone data for platforms without a system database (including Windows).
+tzdata

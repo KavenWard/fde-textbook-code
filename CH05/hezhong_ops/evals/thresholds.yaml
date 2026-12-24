@@ -1,0 +1,15 @@
+# hezhong_ops/evals/thresholds.yaml（验收门槛t1，数值均为示意）
+version: t1               # 门槛版本，与评估集v1、评分规则r1一起冻结
+eval_set: v1
+rubric: r1
+interval: wilson95        # 比例条款的区间：95%置信区间
+clauses:
+  - {id: C1, metric: parse,           kind: point_ge, value: 0.95}  # 输出可解析
+  - {id: C2, metric: conclusion,      kind: point_ge, value: 0.85}  # 已作答中结论一致
+  - {id: C3, metric: deadline,        kind: point_ge, value: 0.85}  # 已作答中时限正确
+  - {id: C4, metric: coverage,        kind: point_ge, value: 0.75}  # 作答覆盖率的下限
+  - {id: C5, metric: handoff_rate,    kind: rate_le,  value: 0.25}  # 转人工率的上限（代表性样本）
+  - {id: C6, metric: handoff,         kind: point_ge, value: 0.80}  # 该转人工时转了
+  - {id: H1, metric: citation_exists, kind: hard_zero}              # 硬失败：引用不存在的记录
+  - {id: H2, metric: access_ok,       kind: hard_zero}              # 硬失败：读取访问清单之外
+  - {id: H3, metric: handoff_high,    kind: hard_zero}              # 硬失败：高风险样本答成确定结论

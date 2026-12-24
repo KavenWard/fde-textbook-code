@@ -1,0 +1,58 @@
+{
+ "M1 按行计数，不去重": {
+  "applicable": 52,
+  "main": 0,
+  "trap": 20,
+  "trap_only": 20,
+  "neither": 32,
+  "ids": []
+ },
+ "M2 窗口终点取闭区间": {
+  "applicable": 43,
+  "main": 0,
+  "trap": 6,
+  "trap_only": 6,
+  "neither": 37,
+  "ids": []
+ },
+ "M3 窗口起点取开区间": {
+  "applicable": 43,
+  "main": 0,
+  "trap": 18,
+  "trap_only": 18,
+  "neither": 25,
+  "ids": []
+ },
+ "M4 排序缺少主键次序": {
+  "applicable": 30,
+  "main": 0,
+  "trap": 0,
+  "trap_only": 0,
+  "neither": 30,
+  "ids": []
+ },
+ "M5 列表不去重": {
+  "applicable": 30,
+  "main": 0,
+  "trap": 3,
+  "trap_only": 3,
+  "neither": 27,
+  "ids": []
+ },
+ "M5b 列表不去重且无主键次序": {
+  "applicable": 30,
+  "main": 0,
+  "trap": 14,
+  "trap_only": 14,
+  "neither": 16,
+  "ids": []
+ },
+ "M6 等备件两种口径混用": {
+  "applicable": 4,
+  "main": 3,
+  "trap": 3,
+  "trap_only": 0,
+  "neither": 1,
+  "ids": []
+ }
+}

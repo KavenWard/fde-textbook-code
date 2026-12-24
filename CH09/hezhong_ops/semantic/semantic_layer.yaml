@@ -1,0 +1,76 @@
+# 语义层初版（0.1）：业务对象、字段、连接关系与指标的定义。
+# 不含告警（第14章首次使用）。表名与字段名按表的用途设定，真实名称以访问获批后的表结构为准。
+version: "0.1"
+status: 草拟
+entities:
+  - name: site
+    label: 站点
+    table: sites
+    primary_key: site_id
+    id_rule: "HZ-S-{区域码}-{四位序号}"
+    dimensions:
+      - {name: area, column: area_code, label: 区域, kind: categorical}
+  - name: network_element
+    label: 网元
+    table: network_elements
+    primary_key: ne_id
+    id_rule: "NE-{类型}-{六位序号}"
+    dimensions:
+      - {name: element_type, column: type_code, label: 网元类型, kind: categorical}
+    relations:
+      - {to: site, column: site_id, cardinality: many_to_one}
+  - name: ticket
+    label: 工单
+    table: trouble_tickets
+    primary_key: ticket_id
+    id_rule: "TT-{年}{六位序号}"
+    dimensions:
+      - {name: status, column: status, label: 状态, kind: categorical}
+      - {name: opened_at, column: opened_at, label: 开单时间, kind: time, grain: minute}
+      - {name: closed_at, column: closed_at, label: 关闭时间, kind: time, grain: minute}
+    relations:
+      # 站点只登记标准编号；别名映射留到第14章
+      - {to: site, column: site_ref, cardinality: many_to_one,
+         note: "仅标准写法可直接连接，汇总时须注明未连接的行数"}
+      - {to: network_element, column: ne_id, cardinality: many_to_one}
+    hidden_columns: [customer_phone]    # 分级见 sensitivity.yaml
+  - name: part
+    label: 备件
+    table: parts
+    primary_key: part_id
+    id_rule: "P-{五位}"
+    relations:
+      - {to: ticket, through: ticket_parts, cardinality: many_to_many}
+  - name: engineer
+    label: 工程师
+    table: engineers
+    primary_key: engineer_id
+    dimensions:
+      - {name: team, column: team, label: 班组, kind: categorical}
+    # 手机号与绩效评分不登记为可查询字段，分级见 sensitivity.yaml
+    hidden_columns: [phone, performance_score]
+metrics:
+  - name: ticket_count
+    label: 工单数
+    entity: ticket
+    expr: {agg: count_distinct, column: ticket_id}
+    registry_ref: "指标口径登记表·工单数（待补登）"
+    owner: Tom
+    version: "0.1"
+    status: 待认定
+  - name: overdue_ticket_ratio
+    label: 超时限工单比例
+    entity: ticket
+    registry_ref: "指标口径登记表·超时限工单比例"
+    start_time: 待认定        # 候选：开单时间、电话通知时刻，由Emma认定
+    owner: Emma
+    version: "0.1"
+    status: 草拟
+  - name: resolved_ticket_count
+    label: 已解决工单数
+    entity: ticket
+    registry_ref: "问题登记表D2"
+    definition: 待认定         # 两个部门的定义不同，由Tom认定结果口径
+    owner: Tom
+    version: "0.1"
+    status: 草拟

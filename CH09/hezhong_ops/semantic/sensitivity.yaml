@@ -1,0 +1,33 @@
+# 敏感字段分级表（0.1，示意）：级别和授权由David认定，业务含义由Tom认定。
+# 本文件只定义，不拦截；运行时的执行见第18章。
+version: "0.1"
+status: 草拟
+levels:
+  内部: 本公司员工在工作中可见，不得对外提供
+  受限: 仅限授权岗位，按登记的用途使用，不进入模型提示和日志明文
+  严格受限: 本项目不读取；确需使用须逐次审批并另行评审
+fields:
+  - table: engineers
+    column: phone
+    label: 工程师手机号
+    level: 受限
+    roles: [值班主管, 外场班组长]
+    allow: [派单联络]
+    deny: [模型提示, 评估集明文, 日志明文, 对外提供]
+    read_in_project: false      # 工程师表不在已批清单内；派单联络到第16章再申请
+  - table: engineers
+    column: performance_score
+    label: 绩效评分
+    level: 严格受限
+    roles: []
+    allow: []
+    deny: [模型提示, 评估集, 日志, 汇总到站点或工单指标, 对外提供]
+    read_in_project: false
+  - table: trouble_tickets
+    column: customer_phone      # 字段名为示意，待补入贯穿案例设定
+    label: 客户手机号
+    level: 严格受限
+    roles: []
+    allow: []
+    deny: [模型提示, 评估集, 日志, 对外提供]
+    read_in_project: false

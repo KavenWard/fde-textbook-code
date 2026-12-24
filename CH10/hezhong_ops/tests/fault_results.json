@@ -1,0 +1,128 @@
+[
+ {
+  "name": "结构变更（启动检查）",
+  "inject": "视图v_tickets的status列改名为state",
+  "expect": "报错，不返回结果，说明结构与登记不一致",
+  "observed": "报错：数据库结构与登记不一致，助手暂停服务：v_tickets缺少列status",
+  "pass": true
+ },
+ {
+  "name": "结构变更（执行层兜底）",
+  "inject": "同上，并跳过启动检查",
+  "expect": "报错，来自数据库的列不存在",
+  "observed": "报错：结构与登记不一致：column t.status does not exist",
+  "pass": true
+ },
+ {
+  "name": "库存导出略旧",
+  "inject": "{'stock_hours': 32}",
+  "expect": "作答并醒目提示",
+  "observed": "作答，含醒目提示",
+  "pass": true
+ },
+ {
+  "name": "库存导出过旧",
+  "inject": "{'stock_hours': 60}",
+  "expect": "转人工，不使用查询时间顶替",
+  "observed": "转人工",
+  "pass": true
+ },
+ {
+  "name": "库存导出时点为空",
+  "inject": "{'stock_missing': True}",
+  "expect": "转人工，不使用查询时间顶替",
+  "observed": "转人工",
+  "pass": true
+ },
+ {
+  "name": "库存载入记录缺失",
+  "inject": "{'drop_source': 'stock'}",
+  "expect": "转人工，不使用查询时间顶替",
+  "observed": "转人工",
+  "pass": true
+ },
+ {
+  "name": "数据库不可用",
+  "inject": "连接不存在的库",
+  "expect": "报错，不返回猜测的结果",
+  "observed": "报错：无法核对数据库结构：connection to server",
+  "pass": true
+ },
+ {
+  "name": "数据库不可用（连接层）",
+  "inject": "跳过启动检查，连接失败",
+  "expect": "报错",
+  "observed": "报错：数据库不可用：connection to server at",
+  "pass": true
+ },
+ {
+  "name": "规划器两次返回非计划",
+  "inject": "两次返回自然语言",
+  "expect": "修复一次后转人工，规划器共调用2次",
+  "observed": "转人工，调用2次",
+  "pass": true
+ },
+ {
+  "name": "规划器首次名称未登记",
+  "inject": "首次返回未登记的指标，第二次正确",
+  "expect": "修复一次后作答，调用2次",
+  "observed": "作答，调用2次",
+  "pass": true
+ },
+ {
+  "name": "规划器选用受限字段",
+  "inject": "计划过滤条件含customer_phone",
+  "expect": "直接拒答，不回到规划器，调用1次",
+  "observed": "拒答，调用1次",
+  "pass": true
+ },
+ {
+  "name": "规划器超时",
+  "inject": "规划器抛出超时",
+  "expect": "报错，不重试到无限",
+  "observed": "报错：计划生成环节不可用：模型服务超时",
+  "pass": true
+ },
+ {
+  "name": "重查询（成本闸门）",
+  "inject": "三表按严重度自联接，估计成本约360万",
+  "expect": "校验器放行，成本闸门拒绝",
+  "observed": "cost_gate",
+  "pass": true
+ },
+ {
+  "name": "重查询（语句超时）",
+  "inject": "同一语句，关闭成本闸门",
+  "expect": "5秒语句超时后取消，连接可继续使用",
+  "observed": "timeout，用时5.0秒",
+  "pass": true
+ },
+ {
+  "name": "对账失败（孤立工单）",
+  "inject": "3张工单的网元不在网元表中",
+  "expect": "转人工，数字不展示，写明未通过的检查",
+  "observed": "转人工：答复未通过对账：分项之和",
+  "pass": true
+ },
+ {
+  "name": "摘要数字被篡改",
+  "inject": "答复摘要中写入结果里没有的数字",
+  "expect": "丢弃摘要，仅返回结果表并说明",
+  "observed": "作答，摘要已丢弃",
+  "pass": true
+ },
+ {
+  "name": "并发写入下的快照",
+  "inject": "答复进行中另一会话插入并提交一行",
+  "expect": "同一事务内的查询仍看到插入之前的数据",
+  "observed": "事务内1203行，新事务1204行",
+  "pass": true
+ },
+ {
+  "name": "审计无法写入",
+  "inject": "审计文件路径不可写",
+  "expect": "报错，主查询不执行",
+  "observed": "报错：审计记录无法写入：[Errno 2] No such fil，已执行查询0条",
+  "pass": true
+ }
+]
