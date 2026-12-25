@@ -7,6 +7,8 @@ Companion code for *AI Forward Deployed Engineering*, organized by textbook chap
 | Directory | Topics | Starting point |
 | --- | --- | --- |
 | [CH05](CH05/) | Evaluation datasets, graders, confidence intervals, acceptance gates, and self-tests | [Chapter notes](CH05/README.md) |
+| [CH07](CH07/) | Model calls, prompt versions, structured outputs, validation, and fault injection | [Chapter notes](CH07/README.md) |
+| [CH08](CH08/) | A first runnable service, business rules, evaluation gates, feedback, and version tracking | [Chapter notes](CH08/README.md) |
 | [CH09](CH09/) | Data quality, dictionaries, ingestion contracts, compatibility, and semantic definitions | `hezhong_ops/docs/` and `tests/` |
 | [CH10](CH10/) | Controlled database queries, read-only execution, auditing, and adversarial evaluation | `hezhong_ops/query/` |
 | [CH14](CH14/) | Entity resolution, time normalization, event processing, routing, and evidence checks | `test_ch14_*.py` |
@@ -53,6 +55,31 @@ cd CH05
 python -m pytest tests
 python -c "from hezhong_ops.evals import controls, dataset; controls.selftest('hezhong_ops/evals/thresholds.yaml', dataset.load_tickets())"
 ```
+
+### Chapter 7
+
+```sh
+cd CH07
+python -m pytest -q tests
+python -m hezhong_ops.evals.run_swap --run R0 --fault-tests passed
+```
+
+Use `--fault-tests passed` only after the tests pass. R0 uses a stand-in to exercise the pipeline and failure paths; its agreement rate does not measure model quality. Reports and call records are written to `out/`. See the [chapter notes](CH07/README.md) for cloud and local model configuration.
+
+### Chapter 8
+
+```sh
+cd CH08
+python -m pytest -q tests
+python -m hezhong_ops.evals.runner --split synthetic
+python -m hezhong_ops.evals.runner --split dev --must-pass hezhong_ops/evals/must_pass.txt
+python -m hezhong_ops.service.daily_list
+python ci/check_temp_items.py 2027-06-01
+```
+
+The default rules-based examples use synthetic data and do not call a model. Temporary-item deadlines use a fictional project timeline; the explicit date above makes the teaching check reproducible. Generated reports are written to `out/`.
+
+Chapter 8 also includes an optional merge-check script, `ci/check.sh`, requiring a Linux/macOS shell, Git, and the chapter's locked dependencies. Its lock file was generated with Python 3.13; see the [chapter notes](CH08/README.md) before running the full checks in a separate environment.
 
 ### Chapter 9
 

@@ -1,0 +1,6 @@
+# 核对规则的口径参数与开关。修改须经认定并记录（组件版本清单）。
+rules_version: "0.2"          # 0.2：增加保守转交规则，补充换件说法清单
+clock_start: opened_at        # TEMP:时限起点的暂用取值（待采购部书面认定；另一取值为notified_at）
+near_minutes: 30              # 余量0至30分钟（含）记为near
+conservative_rule: true       # 模型关闭分支的保守转交规则
+model_enabled: false          # 模型环节开关；开启须经新的架构决策记录接受

@@ -1,0 +1,11 @@
+# 换件说法清单。每条四个字段；新增条目须同时在tests/test_rules.py给出反例。
+# match取contains或regex；value取requires_swap、no_swap、cannot_judge。
+# 多条同时命中时按cannot_judge、no_swap、requires_swap的顺序取值。
+- {word: "(暂不|不需|无需)更?换", match: regex, value: cannot_judge, source: 标注指南v1}
+- {word: "已更换", match: contains, value: no_swap, source: 标注指南v1}
+- {word: "需更换", match: contains, value: requires_swap, source: 标注指南v1}
+- {word: "(?<!等)待换", match: regex, value: requires_swap, source: 标注指南v1}
+# 以下为依据失败样本补充的条目  TEMP:换件说法清单的补充（见docs/temp_items.yaml）
+- {word: "整板替换", match: contains, value: requires_swap, source: 开发集失败样本, temp: true}
+- {word: "换新板", match: contains, value: requires_swap, source: 开发集失败样本, temp: true}
+- {word: "重装一块新的", match: contains, value: requires_swap, source: 演示自选工单, temp: true}

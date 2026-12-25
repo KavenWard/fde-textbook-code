@@ -27,3 +27,7 @@ dist/
 .DS_Store
 Thumbs.db
 Desktop.ini
+
+# Generated chapter reports, call records, and raw model outputs
+/CH07/out/
+/CH08/out/

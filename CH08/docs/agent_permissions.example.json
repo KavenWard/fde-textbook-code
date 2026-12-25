@@ -1,0 +1,23 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pytest *)",
+      "Bash(ruff check *)",
+      "Bash(python -m hezhong_ops.evals.runner --split synthetic)"
+    ],
+    "ask": [
+      "Bash(git push *)",
+      "Bash(pip install *)",
+      "Edit(./pyproject.toml)",
+      "Edit(./requirements.lock)",
+      "Edit(./.github/**)",
+      "Edit(./hezhong_ops/rules/params.yaml)"
+    ],
+    "deny": [
+      "Read(./.env)",
+      "Read(./secrets/**)",
+      "Read(./hezhong_ops/evals/data/holdout/**)",
+      "Edit(./hezhong_ops/evals/**)"
+    ]
+  }
+}

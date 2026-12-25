@@ -1,0 +1,22 @@
+# 组件版本清单0.1（表8-10，示意）。auto项由版本模块读取实际加载值，持续集成中比对。
+version: "0.1"
+auto:
+  rules: "0.2"
+  clock_start: opened_at
+  model: 无
+  response: "1"
+  eval_set: v1.1
+  rubric: r1
+  gate: t1
+  access_list: tickets parts contracts
+manual:
+  - {component: 服务代码, change: 审查后合并, rerun: 单元测试与开发集必过清单；验证门前重跑留出集, owner: FDE小组}
+  - {component: 核对规则, change: 规则文件变更须审查, rerun: 开发集与必过清单；影响结论时重跑留出集, owner: 值班班组}
+  - {component: 口径参数, change: 须有认定记录, rerun: 时限相关样本重新评分, owner: 采购部}
+  - {component: 模型与提示, change: 开启须经新的架构决策记录接受, rerun: 开启前后配对比较, owner: FDE小组}
+  - {component: 响应模式, change: 字段变更须升版本, rerun: 响应不变量测试, owner: FDE小组}
+  - {component: 评估集, change: 改成员或判定须更新版本，不改判定的改动升末位, rerun: 全部评测重算, owner: 评估负责人}
+  - {component: 评分规则与评分器, change: 变更须记录并重算历史结果, rerun: 对照系统自检与全部评测, owner: 评估负责人}
+  - {component: 门槛, change: 放宽或收紧须Tom签认, rerun: 验收报告重出, owner: Tom}
+  - {component: 依赖, change: 逐项批准, rerun: 漏洞检查与全部测试, owner: FDE小组}
+  - {component: 读取范围, change: 由信息技术部批准, rerun: 取数测试与权限复核, owner: 信息技术部}

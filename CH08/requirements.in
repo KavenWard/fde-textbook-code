@@ -1,0 +1,5 @@
+# 依赖清单；锁定文件用 pip-compile --generate-hashes 生成
+pyyaml
+pytest
+ruff
+pip-audit
