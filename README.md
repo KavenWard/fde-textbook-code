@@ -11,6 +11,8 @@ Companion code for *AI Forward Deployed Engineering*, organized by textbook chap
 | [CH08](CH08/) | A first runnable service, business rules, evaluation gates, feedback, and version tracking | [Chapter notes](CH08/README.md) |
 | [CH09](CH09/) | Data quality, dictionaries, ingestion contracts, compatibility, and semantic definitions | `hezhong_ops/docs/` and `tests/` |
 | [CH10](CH10/) | Controlled database queries, read-only execution, auditing, and adversarial evaluation | `hezhong_ops/query/` |
+| [CH11](CH11/) | Document parsing, OCR, structured extraction, evidence validation, and review routing | [Chapter notes](CH11/README.md) |
+| [CH12](CH12/) | Knowledge registries, verification, conflicts, retrieval visibility, and maintenance | [Chapter notes](CH12/README.md) |
 | [CH14](CH14/) | Entity resolution, time normalization, event processing, routing, and evidence checks | `test_ch14_*.py` |
 | [CH16](CH16/) | Agent loops, gates, parallel tasks, retries, approvals, state machines, and sagas | `test_*.py` |
 | [CH23](CH23/) | Statistical power, estimator simulations, interrupted time series, and exercise calculations | [Script guide](CH23/README.txt) |
@@ -100,6 +102,31 @@ The comparison unit tests can run without PostgreSQL:
 cd CH10
 python -m hezhong_ops.tests.test_compare
 ```
+
+### Chapter 11
+
+```sh
+cd CH11
+python -m pip install -r requirements.txt
+python -m pytest -q tests
+python -m hezhong_ops.docs.synth_docs
+python -m hezhong_ops.docs.evaluate
+```
+
+OCR requires a separate Tesseract installation with Simplified Chinese language data (`chi_sim`). Check availability with `tesseract --list-langs`. Generating scanned samples also requires a Chinese font; candidate paths are listed in `synth_docs.FONTS`. Generated samples go to `data/`, and evaluation reports go to `out/`.
+
+The extraction model is a regex-based stand-in. Results describe the pipeline's behavior on synthetic documents and do not measure a real model or OCR engine's quality. See the [chapter notes](CH11/README.md) for the separate, single-run holdout evaluation procedure.
+
+### Chapter 12
+
+```sh
+cd CH12
+python -m pip install -r requirements.txt
+python -m pytest -q tests
+python -m hezhong_ops.docs.registry
+```
+
+The bundled `data/` directory contains synthetic knowledge records and source documents. Additional modules cover `scan`, `conflicts`, `reconcile`, `gaps`, `ingest`, and `metrics`. The scripts use a fictional reference date of 2026-12-01; see the [chapter notes](CH12/README.md) for date overrides and regeneration with `hezhong_ops.docs.build`.
 
 ### Chapters 14 and 16
 

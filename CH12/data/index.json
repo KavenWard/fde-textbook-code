@@ -1,0 +1,255 @@
+[
+ {
+  "id": "KB-DOC-0001",
+  "version": "V1.0",
+  "status": "冲突待裁定",
+  "notice": [
+   "存在冲突"
+  ],
+  "rank": "正常"
+ },
+ {
+  "id": "KB-DOC-0002",
+  "version": "V1.0",
+  "status": "有效",
+  "notice": [],
+  "rank": "正常"
+ },
+ {
+  "id": "KB-DOC-0003",
+  "version": "V1.0",
+  "status": "有效",
+  "notice": [],
+  "rank": "正常"
+ },
+ {
+  "id": "KB-DOC-0004",
+  "version": "V1.0",
+  "status": "有效",
+  "notice": [],
+  "rank": "正常"
+ },
+ {
+  "id": "KB-DOC-0005",
+  "version": "V1.0",
+  "status": "有效",
+  "notice": [],
+  "rank": "正常"
+ },
+ {
+  "id": "KB-DOC-0006",
+  "version": "V1.0",
+  "status": "有效",
+  "notice": [],
+  "rank": "正常"
+ },
+ {
+  "id": "KB-DOC-0007",
+  "version": "V2.1",
+  "status": "冲突待裁定",
+  "notice": [
+   "存在冲突"
+  ],
+  "rank": "正常"
+ },
+ {
+  "id": "KB-DOC-0008",
+  "version": "V2.1",
+  "status": "有效",
+  "notice": [],
+  "rank": "正常"
+ },
+ {
+  "id": "KB-DOC-0009",
+  "version": "V2.1",
+  "status": "有效",
+  "notice": [],
+  "rank": "正常"
+ },
+ {
+  "id": "KB-DOC-0010",
+  "version": "V2.1",
+  "status": "有效",
+  "notice": [],
+  "rank": "正常"
+ },
+ {
+  "id": "KB-DOC-0011",
+  "version": "V2.1",
+  "status": "有效",
+  "notice": [],
+  "rank": "正常"
+ },
+ {
+  "id": "KB-DOC-0012",
+  "version": "V2.1",
+  "status": "有效",
+  "notice": [],
+  "rank": "正常"
+ },
+ {
+  "id": "KB-RPT-0001",
+  "version": "评估集v1",
+  "status": "有效",
+  "notice": [],
+  "rank": "正常"
+ },
+ {
+  "id": "KB-RPT-0002",
+  "version": "评估集v1",
+  "status": "有效",
+  "notice": [],
+  "rank": "正常"
+ },
+ {
+  "id": "KB-RPT-0003",
+  "version": "评估集v1",
+  "status": "有效",
+  "notice": [],
+  "rank": "正常"
+ },
+ {
+  "id": "KB-RPT-0004",
+  "version": "评估集v1",
+  "status": "有效",
+  "notice": [],
+  "rank": "正常"
+ },
+ {
+  "id": "KB-RPT-0005",
+  "version": "评估集v1",
+  "status": "有效",
+  "notice": [],
+  "rank": "正常"
+ },
+ {
+  "id": "KB-RPT-0006",
+  "version": "评估集v1",
+  "status": "有效",
+  "notice": [],
+  "rank": "正常"
+ },
+ {
+  "id": "KB-RPT-0007",
+  "version": "评估集v1",
+  "status": "有效",
+  "notice": [],
+  "rank": "正常"
+ },
+ {
+  "id": "KB-RPT-0008",
+  "version": "评估集v1",
+  "status": "有效",
+  "notice": [],
+  "rank": "正常"
+ },
+ {
+  "id": "KB-RPT-0009",
+  "version": "评估集v1",
+  "status": "有效",
+  "notice": [],
+  "rank": "正常"
+ },
+ {
+  "id": "KB-RPT-0010",
+  "version": "评估集v1",
+  "status": "有效",
+  "notice": [],
+  "rank": "正常"
+ },
+ {
+  "id": "KB-RPT-0011",
+  "version": "评估集v1",
+  "status": "有效",
+  "notice": [],
+  "rank": "正常"
+ },
+ {
+  "id": "KB-RPT-0012",
+  "version": "评估集v1",
+  "status": "有效",
+  "notice": [],
+  "rank": "正常"
+ },
+ {
+  "id": "KB-RPT-0013",
+  "version": "评估集v1",
+  "status": "有效",
+  "notice": [],
+  "rank": "正常"
+ },
+ {
+  "id": "KB-RPT-0014",
+  "version": "评估集v1",
+  "status": "有效",
+  "notice": [],
+  "rank": "正常"
+ },
+ {
+  "id": "KB-RPT-0015",
+  "version": "评估集v1",
+  "status": "有效",
+  "notice": [],
+  "rank": "正常"
+ },
+ {
+  "id": "KB-RPT-0016",
+  "version": "评估集v1",
+  "status": "有效",
+  "notice": [],
+  "rank": "正常"
+ },
+ {
+  "id": "KB-RPT-0017",
+  "version": "评估集v1",
+  "status": "有效",
+  "notice": [],
+  "rank": "正常"
+ },
+ {
+  "id": "KB-RPT-0018",
+  "version": "评估集v1",
+  "status": "有效",
+  "notice": [],
+  "rank": "正常"
+ },
+ {
+  "id": "KB-RPT-0019",
+  "version": "评估集v1",
+  "status": "有效",
+  "notice": [],
+  "rank": "正常"
+ },
+ {
+  "id": "KB-RPT-0020",
+  "version": "评估集v1",
+  "status": "有效",
+  "notice": [],
+  "rank": "正常"
+ },
+ {
+  "id": "KB-EXP-0001",
+  "version": "V1.0",
+  "status": "有效",
+  "notice": [],
+  "rank": "正常"
+ },
+ {
+  "id": "KB-EXP-0002",
+  "version": "V1.0",
+  "status": "有效",
+  "notice": [
+   "单一来源、待核"
+  ],
+  "rank": "正常"
+ },
+ {
+  "id": "KB-EXP-0003",
+  "version": "V1.0",
+  "status": "有效",
+  "notice": [
+   "单一来源、待核"
+  ],
+  "rank": "正常"
+ }
+]

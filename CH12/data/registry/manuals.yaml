@@ -1,0 +1,554 @@
+- id: KB-DOC-0001
+  version: V1.0
+  title: 蓄电池电压低处置（手册V1）
+  content_type: 程序与规程
+  status: 冲突待裁定
+  risk: 高
+  evidence_status: 已核实
+  verifications:
+  - date: 2026-09-15
+    source: originals/manual_v1_01.txt
+    conclusion: 核实通过
+  source:
+    system: 手册目录
+    path: originals/manual_v1_01.txt
+    sha256: 57322c0b18d08b082c12c6c4721ee573757189d8133a2fddf105b6d0b299b5a0
+    body_sha256: 99260cb9a901b13b6e9c8c72764b6ba1ace9567b2acf1e76d180b54c63f9539d
+    chain:
+    - 原件
+    - 解析结果
+    - 审核记录
+  owner: 运维中心指定负责人
+  approver: 运维中心指定负责人
+  reviewer: 运维中心指定负责人
+  applies_to:
+    device_class:
+    - 电源设备
+    model:
+    - 型号A
+    - 型号B
+    firmware: '>=2.0,<3.5'
+    region: 不限
+  effective_date: 2026-03-01
+  last_verified: 2026-09-15
+  valid_days: 180
+  status_changed_at: 2026-11-20
+  access:
+    level: 内部
+    customer_related: false
+    contains_pii: false
+  supersedes: []
+  conflicts_with:
+  - KB-DOC-0007
+  params:
+  - alarm: 蓄电池电压低
+    name: 转人工门限
+    value: 46.0
+    unit: V
+- id: KB-DOC-0002
+  version: V1.0
+  title: 机房高温处置（手册V1）
+  content_type: 程序与规程
+  status: 有效
+  risk: 高
+  evidence_status: 已核实
+  verifications:
+  - date: 2026-09-15
+    source: originals/manual_v1_02.txt
+    conclusion: 核实通过
+  source:
+    system: 手册目录
+    path: originals/manual_v1_02.txt
+    sha256: 573c8a5fc86ce78b65fc415a911d141edd1656f84a46ada2a82dac05893e9247
+    body_sha256: ad23209840413c83ef977a65907b7e76703fdf3222a0290ed84858e014f3b417
+    chain:
+    - 原件
+    - 解析结果
+    - 审核记录
+  owner: 运维中心指定负责人
+  approver: 运维中心指定负责人
+  reviewer: 运维中心指定负责人
+  applies_to:
+    device_class:
+    - 电源设备
+    model:
+    - 型号A
+    - 型号B
+    firmware: '>=2.0,<3.5'
+    region: 不限
+  effective_date: 2026-03-01
+  last_verified: 2026-09-15
+  valid_days: 180
+  status_changed_at: 2026-09-15
+  access:
+    level: 内部
+    customer_related: false
+    contains_pii: false
+  supersedes: []
+  conflicts_with: []
+  params:
+  - alarm: 机房高温
+    name: 告警门限
+    value: 35
+    unit: ℃
+- id: KB-DOC-0003
+  version: V1.0
+  title: 整流模块故障处置（手册V1）
+  content_type: 程序与规程
+  status: 有效
+  risk: 高
+  evidence_status: 已核实
+  verifications:
+  - date: 2026-09-15
+    source: originals/manual_v1_03.txt
+    conclusion: 核实通过
+  source:
+    system: 手册目录
+    path: originals/manual_v1_03.txt
+    sha256: 9840b6fe738306b95aae4feab85f661f93b2ded06af9c6ed90e84c3c8fb6daae
+    body_sha256: d82cf814c82b3ec12814dfcb63bdf7097392c6f70420f80e8704309dada239b0
+    chain:
+    - 原件
+    - 解析结果
+    - 审核记录
+  owner: 运维中心指定负责人
+  approver: 运维中心指定负责人
+  reviewer: 运维中心指定负责人
+  applies_to:
+    device_class:
+    - 电源设备
+    model:
+    - 型号A
+    - 型号B
+    firmware: '>=2.0,<3.5'
+    region: 不限
+  effective_date: 2026-03-01
+  last_verified: 2026-09-15
+  valid_days: 180
+  status_changed_at: 2026-09-15
+  access:
+    level: 内部
+    customer_related: false
+    contains_pii: false
+  supersedes: []
+  conflicts_with: []
+  params:
+  - alarm: 整流模块故障
+    name: 复位次数上限
+    value: 2
+    unit: 次
+- id: KB-DOC-0004
+  version: V1.0
+  title: 市电中断处置（手册V1）
+  content_type: 程序与规程
+  status: 有效
+  risk: 高
+  evidence_status: 已核实
+  verifications:
+  - date: 2026-09-15
+    source: originals/manual_v1_04.txt
+    conclusion: 核实通过
+  source:
+    system: 手册目录
+    path: originals/manual_v1_04.txt
+    sha256: 14232872b819640d5ac4b92a36b4e7c3619b40786638f53ce67a4422ef233ebc
+    body_sha256: e0373f39a5b4f69d400c403299a6cbb90fdd9944a28a8ee23b210ef3bce7cdb9
+    chain:
+    - 原件
+    - 解析结果
+    - 审核记录
+  owner: 运维中心指定负责人
+  approver: 运维中心指定负责人
+  reviewer: 运维中心指定负责人
+  applies_to:
+    device_class:
+    - 电源设备
+    model:
+    - 型号A
+    - 型号B
+    firmware: '>=2.0,<3.5'
+    region: 不限
+  effective_date: 2026-03-01
+  last_verified: 2026-09-15
+  valid_days: 180
+  status_changed_at: 2026-09-15
+  access:
+    level: 内部
+    customer_related: false
+    contains_pii: false
+  supersedes: []
+  conflicts_with: []
+  params:
+  - alarm: 市电中断
+    name: 续航告知门限
+    value: 60
+    unit: min
+- id: KB-DOC-0005
+  version: V1.0
+  title: 接地电阻超标处置（手册V1）
+  content_type: 程序与规程
+  status: 有效
+  risk: 高
+  evidence_status: 已核实
+  verifications:
+  - date: 2026-09-15
+    source: originals/manual_v1_05.txt
+    conclusion: 核实通过
+  source:
+    system: 手册目录
+    path: originals/manual_v1_05.txt
+    sha256: 983087eb77a24bbc0f7cd7cfdf783fbde189578fb436d341cf1d4cfe7408ab3a
+    body_sha256: b778ba068717f685cd34066adce3a327df81e6f20b77df541e5ff226ba0838fe
+    chain:
+    - 原件
+    - 解析结果
+    - 审核记录
+  owner: 运维中心指定负责人
+  approver: 运维中心指定负责人
+  reviewer: 运维中心指定负责人
+  applies_to:
+    device_class:
+    - 电源设备
+    model:
+    - 型号A
+    - 型号B
+    firmware: '>=2.0,<3.5'
+    region: 不限
+  effective_date: 2026-03-01
+  last_verified: 2026-09-15
+  valid_days: 180
+  status_changed_at: 2026-09-15
+  access:
+    level: 内部
+    customer_related: false
+    contains_pii: false
+  supersedes: []
+  conflicts_with: []
+  params:
+  - alarm: 接地电阻超标
+    name: 告警门限
+    value: 4.0
+    unit: Ω
+- id: KB-DOC-0006
+  version: V1.0
+  title: 风扇故障处置（手册V1）
+  content_type: 程序与规程
+  status: 有效
+  risk: 高
+  evidence_status: 已核实
+  verifications:
+  - date: 2026-09-15
+    source: originals/manual_v1_06.txt
+    conclusion: 核实通过
+  source:
+    system: 手册目录
+    path: originals/manual_v1_06.txt
+    sha256: 7e11e95efd74da761f3524f820dd8cb4c6e30f94ce55d87db7a3bbc1549b6e79
+    body_sha256: 3cc2fe46d8a74d80a0435f7f9533e0329be5b7645abf6551ac3fafe0d9785799
+    chain:
+    - 原件
+    - 解析结果
+    - 审核记录
+  owner: 运维中心指定负责人
+  approver: 运维中心指定负责人
+  reviewer: 运维中心指定负责人
+  applies_to:
+    device_class:
+    - 电源设备
+    model:
+    - 型号A
+    - 型号B
+    firmware: '>=2.0,<3.5'
+    region: 不限
+  effective_date: 2026-03-01
+  last_verified: 2026-09-15
+  valid_days: 180
+  status_changed_at: 2026-09-15
+  access:
+    level: 内部
+    customer_related: false
+    contains_pii: false
+  supersedes: []
+  conflicts_with: []
+  params:
+  - alarm: 风扇故障
+    name: 告警门限
+    value: 1200
+    unit: rpm
+- id: KB-DOC-0007
+  version: V2.1
+  title: 蓄电池电压低处置（手册V2）
+  content_type: 程序与规程
+  status: 冲突待裁定
+  risk: 高
+  evidence_status: 已核实
+  verifications:
+  - date: 2026-09-15
+    source: originals/manual_v2_01.txt
+    conclusion: 核实通过
+  source:
+    system: 手册目录
+    path: originals/manual_v2_01.txt
+    sha256: a9b508823cd5929baa5bfafb4dc522f4421097bb5bea46c7ba2a66da4da3f577
+    body_sha256: cda51dfdd629bfc6711c67b37f236d727ecba42c765d74e3c6a1f2255c23a69d
+    chain:
+    - 原件
+    - 解析结果
+    - 审核记录
+  owner: 运维中心指定负责人
+  approver: 运维中心指定负责人
+  reviewer: 运维中心指定负责人
+  applies_to:
+    device_class:
+    - 电源设备
+    model:
+    - 型号A
+    - 型号B
+    firmware: '>=3.0,<4.0'
+    region: 不限
+  effective_date: 2026-03-01
+  last_verified: 2026-09-15
+  valid_days: 180
+  status_changed_at: 2026-11-20
+  access:
+    level: 内部
+    customer_related: false
+    contains_pii: false
+  supersedes: []
+  conflicts_with:
+  - KB-DOC-0001
+  params:
+  - alarm: 蓄电池电压低
+    name: 转人工门限
+    value: 45.0
+    unit: V
+- id: KB-DOC-0008
+  version: V2.1
+  title: 机房高温处置（手册V2）
+  content_type: 程序与规程
+  status: 有效
+  risk: 高
+  evidence_status: 已核实
+  verifications:
+  - date: 2026-09-15
+    source: originals/manual_v2_02.txt
+    conclusion: 核实通过
+  source:
+    system: 手册目录
+    path: originals/manual_v2_02.txt
+    sha256: bb9e4d2e1dd593adcc519af53b05b89fdd605a441ec2a0294f92ad266dd9129e
+    body_sha256: ddc482e2397e0a2f78c96dee804aa74f9ef74ab00001da6a54c755795b7bd35c
+    chain:
+    - 原件
+    - 解析结果
+    - 审核记录
+  owner: 运维中心指定负责人
+  approver: 运维中心指定负责人
+  reviewer: 运维中心指定负责人
+  applies_to:
+    device_class:
+    - 电源设备
+    model:
+    - 型号A
+    - 型号B
+    firmware: '>=3.0,<4.0'
+    region: 不限
+  effective_date: 2026-03-01
+  last_verified: 2026-09-15
+  valid_days: 180
+  status_changed_at: 2026-09-15
+  access:
+    level: 内部
+    customer_related: false
+    contains_pii: false
+  supersedes: []
+  conflicts_with: []
+  params:
+  - alarm: 机房高温
+    name: 告警门限
+    value: 35
+    unit: ℃
+- id: KB-DOC-0009
+  version: V2.1
+  title: 整流模块故障处置（手册V2）
+  content_type: 程序与规程
+  status: 有效
+  risk: 高
+  evidence_status: 已核实
+  verifications:
+  - date: 2026-09-15
+    source: originals/manual_v2_03.txt
+    conclusion: 核实通过
+  source:
+    system: 手册目录
+    path: originals/manual_v2_03.txt
+    sha256: 99a85b69e0d5d5a6ed77a6006d8d6ae0ea12126c17e1e71a0f1edd37126a7db5
+    body_sha256: f6d04cb0590b965568795e1a5a4fafc0522ad856052927cc97650a59a1f3b8bc
+    chain:
+    - 原件
+    - 解析结果
+    - 审核记录
+  owner: 运维中心指定负责人
+  approver: 运维中心指定负责人
+  reviewer: 运维中心指定负责人
+  applies_to:
+    device_class:
+    - 电源设备
+    model:
+    - 型号A
+    - 型号B
+    firmware: '>=3.0,<4.0'
+    region: 不限
+  effective_date: 2026-03-01
+  last_verified: 2026-09-15
+  valid_days: 180
+  status_changed_at: 2026-09-15
+  access:
+    level: 内部
+    customer_related: false
+    contains_pii: false
+  supersedes: []
+  conflicts_with: []
+  params:
+  - alarm: 整流模块故障
+    name: 复位次数上限
+    value: 2
+    unit: 次
+- id: KB-DOC-0010
+  version: V2.1
+  title: 市电中断处置（手册V2）
+  content_type: 程序与规程
+  status: 有效
+  risk: 高
+  evidence_status: 已核实
+  verifications:
+  - date: 2026-09-15
+    source: originals/manual_v2_04.txt
+    conclusion: 核实通过
+  source:
+    system: 手册目录
+    path: originals/manual_v2_04.txt
+    sha256: 3862c29300bbcb1a592f26336558a9335f7069a72b2753306d87d630a108ba82
+    body_sha256: 02b276913f236408c6771f47cb95b08ba4a29464ef5471a4833e868c552fb47b
+    chain:
+    - 原件
+    - 解析结果
+    - 审核记录
+  owner: 运维中心指定负责人
+  approver: 运维中心指定负责人
+  reviewer: 运维中心指定负责人
+  applies_to:
+    device_class:
+    - 电源设备
+    model:
+    - 型号A
+    - 型号B
+    firmware: '>=3.0,<4.0'
+    region: 不限
+  effective_date: 2026-03-01
+  last_verified: 2026-09-15
+  valid_days: 180
+  status_changed_at: 2026-09-15
+  access:
+    level: 内部
+    customer_related: false
+    contains_pii: false
+  supersedes: []
+  conflicts_with: []
+  params:
+  - alarm: 市电中断
+    name: 续航告知门限
+    value: 60
+    unit: min
+- id: KB-DOC-0011
+  version: V2.1
+  title: 接地电阻超标处置（手册V2）
+  content_type: 程序与规程
+  status: 有效
+  risk: 高
+  evidence_status: 已核实
+  verifications:
+  - date: 2026-09-15
+    source: originals/manual_v2_05.txt
+    conclusion: 核实通过
+  source:
+    system: 手册目录
+    path: originals/manual_v2_05.txt
+    sha256: de7044738bd0b896f78ce600e7444898a0d3882e4dfc313bf61919601b569238
+    body_sha256: 5ab1cd8a0155661923557e492dd8e4b7195778e30275b5fed15e22e9f4f5b630
+    chain:
+    - 原件
+    - 解析结果
+    - 审核记录
+  owner: 运维中心指定负责人
+  approver: 运维中心指定负责人
+  reviewer: 运维中心指定负责人
+  applies_to:
+    device_class:
+    - 电源设备
+    model:
+    - 型号A
+    - 型号B
+    firmware: '>=3.0,<4.0'
+    region: 不限
+  effective_date: 2026-03-01
+  last_verified: 2026-09-15
+  valid_days: 180
+  status_changed_at: 2026-09-15
+  access:
+    level: 内部
+    customer_related: false
+    contains_pii: false
+  supersedes: []
+  conflicts_with: []
+  params:
+  - alarm: 接地电阻超标
+    name: 告警门限
+    value: 4.0
+    unit: Ω
+- id: KB-DOC-0012
+  version: V2.1
+  title: 风扇故障处置（手册V2）
+  content_type: 程序与规程
+  status: 有效
+  risk: 高
+  evidence_status: 已核实
+  verifications:
+  - date: 2026-09-15
+    source: originals/manual_v2_06.txt
+    conclusion: 核实通过
+  source:
+    system: 手册目录
+    path: originals/manual_v2_06.txt
+    sha256: d9c5eaabde1fc6eb051196a806e2c788e215f811f86cf97f84439ec279fde539
+    body_sha256: 95df13775623e2bfd854356b4cf5baa893f6ea7d366ab16f691e803773e7467e
+    chain:
+    - 原件
+    - 解析结果
+    - 审核记录
+  owner: 运维中心指定负责人
+  approver: 运维中心指定负责人
+  reviewer: 运维中心指定负责人
+  applies_to:
+    device_class:
+    - 电源设备
+    model:
+    - 型号A
+    - 型号B
+    firmware: '>=3.0,<4.0'
+    region: 不限
+  effective_date: 2026-03-01
+  last_verified: 2026-09-15
+  valid_days: 180
+  status_changed_at: 2026-09-15
+  access:
+    level: 内部
+    customer_related: false
+    contains_pii: false
+  supersedes: []
+  conflicts_with: []
+  params:
+  - alarm: 风扇故障
+    name: 告警门限
+    value: 1200
+    unit: rpm

@@ -1,0 +1,12 @@
+pydantic>=2
+pypdf
+pdfplumber
+pypdfium2
+reportlab
+python-docx
+openpyxl
+Pillow
+numpy
+opencv-python-headless
+pytesseract
+pytest

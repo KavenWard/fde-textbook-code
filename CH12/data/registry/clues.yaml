@@ -1,0 +1,200 @@
+- id: KB-EXP-0001
+  version: V1.0
+  title: 值班核对次序
+  content_type: 经验与判断
+  status: 有效
+  risk: 一般
+  evidence_status: 已核实
+  verifications:
+  - date: 2026-10-10
+    source: 预留记录与到库记录比对
+    conclusion: 核实通过
+  source:
+    system: 线索登记
+    path: originals/clue_01.txt
+    sha256: e068a9e557b53c2e75738133f92504ae5b70c631aedc9218d4e93c0471b3c504
+    body_sha256: 11fe23ca1a433f5f7786ce47d18aba0485c624e516bb4c6d7f2ac77c734ba2ee
+    chain:
+    - 原件
+    - 解析结果
+    - 审核记录
+  owner: Alice
+  approver: Alice
+  reviewer: Alice
+  applies_to:
+    device_class:
+    - 电源设备
+    model: 不限
+    firmware: 不适用
+    region: 不限
+  effective_date: 2026-10-01
+  last_verified: 2026-10-10
+  valid_days: 90
+  status_changed_at: 2026-10-10
+  access:
+    level: 内部
+    customer_related: false
+    contains_pii: false
+  supersedes: []
+  conflicts_with: []
+  params: []
+- id: KB-EXP-0002
+  version: V1.0
+  title: 老站续航不足　站点甲
+  content_type: 经验与判断
+  status: 有效
+  risk: 一般
+  evidence_status: 单一来源
+  verifications:
+  - date: 2026-10-10
+    source: 本人陈述
+    conclusion: 待核
+  source:
+    system: 线索登记
+    path: originals/clue_02.txt
+    sha256: 2e0322830c9045f7e304b66abdc234323a7003cf52d8268cf935c2f583af9bb0
+    body_sha256: 2c00119bd39a9c3592df7bd9b259bc49935e464f0bac629cac24a3cf852e64bc
+    chain:
+    - 原件
+    - 解析结果
+    - 审核记录
+  owner: Alice
+  approver: Alice
+  reviewer: Alice
+  applies_to:
+    device_class:
+    - 电源设备
+    model: 不限
+    firmware: 不适用
+    region: 不限
+  effective_date: 2026-10-01
+  last_verified: 2026-10-10
+  valid_days: 90
+  status_changed_at: 2026-10-10
+  access:
+    level: 内部
+    customer_related: false
+    contains_pii: false
+  supersedes: []
+  conflicts_with: []
+  params: []
+- id: KB-EXP-0003
+  version: V1.0
+  title: 老站续航不足　站点乙
+  content_type: 经验与判断
+  status: 有效
+  risk: 一般
+  evidence_status: 单一来源
+  verifications:
+  - date: 2026-10-10
+    source: 本人陈述
+    conclusion: 待核
+  source:
+    system: 线索登记
+    path: originals/clue_03.txt
+    sha256: f6ea7101c4cfe8edbc04fee4d90e92d2158fa9c21ecc5b3fb4cc187e9001513f
+    body_sha256: e2c103e0906a41d2b836ecd35e380755a50df26a2250fd4117a07b86dd9ad1be
+    chain:
+    - 原件
+    - 解析结果
+    - 审核记录
+  owner: Alice
+  approver: Alice
+  reviewer: Alice
+  applies_to:
+    device_class:
+    - 电源设备
+    model: 不限
+    firmware: 不适用
+    region: 不限
+  effective_date: 2026-10-01
+  last_verified: 2026-10-10
+  valid_days: 90
+  status_changed_at: 2026-10-10
+  access:
+    level: 内部
+    customer_related: false
+    contains_pii: false
+  supersedes: []
+  conflicts_with: []
+  params: []
+- id: KB-EXP-0004
+  version: V1.0
+  title: 老站续航不足　站点丙
+  content_type: 经验与判断
+  status: 已退役
+  risk: 一般
+  evidence_status: 已推翻
+  verifications:
+  - date: 2026-10-10
+    source: 本人陈述
+    conclusion: 已推翻
+  source:
+    system: 线索登记
+    path: originals/clue_04.txt
+    sha256: bfa1a153e6fff0d8c29e9ba3ba16aa3895d81df7e9b2ccfdeaa48c56be131914
+    body_sha256: a5b5c7ab0de80a1bb852ff15d8394a8b6d2ad1916dd579052bae879f77f65dfb
+    chain:
+    - 原件
+    - 解析结果
+    - 审核记录
+  owner: Alice
+  approver: Alice
+  reviewer: Alice
+  applies_to:
+    device_class:
+    - 电源设备
+    model: 不限
+    firmware: 不适用
+    region: 不限
+  effective_date: 2026-10-01
+  last_verified: 2026-10-10
+  valid_days: 90
+  status_changed_at: 2026-10-10
+  access:
+    level: 内部
+    customer_related: false
+    contains_pii: false
+  supersedes: []
+  conflicts_with: []
+  params: []
+- id: KB-EXP-0005
+  version: V1.0
+  title: 整流模块复位技巧
+  content_type: 经验与判断
+  status: 草稿
+  risk: 高
+  evidence_status: 单一来源
+  verifications:
+  - date: 2026-10-10
+    source: 本人陈述
+    conclusion: 待核
+  source:
+    system: 线索登记
+    path: originals/clue_05.txt
+    sha256: 81d309e62a77db0b8663468a6651f8fc88ab3017c664b2928a561651f6e517c1
+    body_sha256: 7648fdad86bace681f30fb48e471501bb5f18d7afa5f2963e7b6303b9df0d9e9
+    chain:
+    - 原件
+    - 解析结果
+    - 审核记录
+  owner: Alice
+  approver: Alice
+  reviewer: Alice
+  applies_to:
+    device_class:
+    - 电源设备
+    model: 不限
+    firmware: 不适用
+    region: 不限
+  effective_date: 2026-10-01
+  last_verified: 2026-10-10
+  valid_days: 90
+  status_changed_at: 2026-10-10
+  access:
+    level: 内部
+    customer_related: false
+    contains_pii: false
+  supersedes: []
+  conflicts_with: []
+  params: []

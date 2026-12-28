@@ -31,3 +31,7 @@ Desktop.ini
 # Generated chapter reports, call records, and raw model outputs
 /CH07/out/
 /CH08/out/
+/CH11/out/
+
+# Chapter 11 synthetic documents and local holdout run registration
+/CH11/data/

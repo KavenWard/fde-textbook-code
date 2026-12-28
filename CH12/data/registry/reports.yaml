@@ -1,0 +1,800 @@
+- id: KB-RPT-0001
+  version: 评估集v1
+  title: 复盘　电源模块故障（rp-0001）
+  content_type: 案例与复盘
+  status: 有效
+  risk: 一般
+  evidence_status: 已核实
+  verifications:
+  - date: 2026-09-15
+    source: originals/report_rp-0001.txt
+    conclusion: 核实通过
+  source:
+    system: 复盘报告目录
+    path: originals/report_rp-0001.txt
+    sha256: 32d089732d34cab8d4e56122d3b91cc8575ce360e86d5c29ef87ac6e6b57f2c0
+    body_sha256: 7418318915f8049afe56e5d4e9b7893a24c3602ddd660975c5f96f3c425042c0
+    chain:
+    - 原件
+    - 解析结果
+    - 审核记录
+  owner: 运维中心指定负责人
+  approver: 运维中心指定负责人
+  reviewer: 运维中心指定负责人
+  applies_to:
+    device_class:
+    - 电源设备
+    model: 不适用
+    firmware: 不适用
+    region: S-E
+  effective_date: 2026-03-01
+  last_verified: 2026-09-15
+  valid_days: 365
+  status_changed_at: 2026-09-15
+  access:
+    level: 内部
+    customer_related: false
+    contains_pii: false
+  supersedes: []
+  conflicts_with: []
+  params: []
+- id: KB-RPT-0002
+  version: 评估集v1
+  title: 复盘　光缆中断（rp-0002）
+  content_type: 案例与复盘
+  status: 有效
+  risk: 一般
+  evidence_status: 已核实
+  verifications:
+  - date: 2026-09-15
+    source: originals/report_rp-0002.txt
+    conclusion: 核实通过
+  source:
+    system: 复盘报告目录
+    path: originals/report_rp-0002.txt
+    sha256: 9e0434677b568d445c0e041d5a8d77fcefd2ee229bc256478388631afaf36487
+    body_sha256: be85f71cd9ad02066f41325caf50d4561f8ca648f9aae2cc900248de64e6e39b
+    chain:
+    - 原件
+    - 解析结果
+    - 审核记录
+  owner: 运维中心指定负责人
+  approver: 运维中心指定负责人
+  reviewer: 运维中心指定负责人
+  applies_to:
+    device_class:
+    - 其他设备
+    model: 不适用
+    firmware: 不适用
+    region: S-E
+  effective_date: 2026-03-01
+  last_verified: 2026-09-15
+  valid_days: 365
+  status_changed_at: 2026-09-15
+  access:
+    level: 内部
+    customer_related: false
+    contains_pii: false
+  supersedes: []
+  conflicts_with: []
+  params: []
+- id: KB-RPT-0003
+  version: 评估集v1
+  title: 复盘　空调故障致高温（rp-0003）
+  content_type: 案例与复盘
+  status: 有效
+  risk: 一般
+  evidence_status: 已核实
+  verifications:
+  - date: 2026-09-15
+    source: originals/report_rp-0003.txt
+    conclusion: 核实通过
+  source:
+    system: 复盘报告目录
+    path: originals/report_rp-0003.txt
+    sha256: 8f086a396d3cf96361884618695ac85825149b4940736b68aaee6990d44305ba
+    body_sha256: d39c5acb929d03b313da254d8532bffe8010f570a08248b9ab60285871b24715
+    chain:
+    - 原件
+    - 解析结果
+    - 审核记录
+  owner: 运维中心指定负责人
+  approver: 运维中心指定负责人
+  reviewer: 运维中心指定负责人
+  applies_to:
+    device_class:
+    - 其他设备
+    model: 不适用
+    firmware: 不适用
+    region: S-E
+  effective_date: 2026-03-01
+  last_verified: 2026-09-15
+  valid_days: 365
+  status_changed_at: 2026-09-15
+  access:
+    level: 内部
+    customer_related: false
+    contains_pii: false
+  supersedes: []
+  conflicts_with: []
+  params: []
+- id: KB-RPT-0004
+  version: 评估集v1
+  title: 复盘　停电后蓄电池耗尽（rp-0004）
+  content_type: 案例与复盘
+  status: 有效
+  risk: 一般
+  evidence_status: 已核实
+  verifications:
+  - date: 2026-09-15
+    source: originals/report_rp-0004.txt
+    conclusion: 核实通过
+  source:
+    system: 复盘报告目录
+    path: originals/report_rp-0004.txt
+    sha256: 166df084ba87e66635e32df17fe34ca136b19d905dd72839767a0c22f10b3cde
+    body_sha256: a2027adedd126876ad307cbf353b52f8f19c2bd92591a133b988024536f7d7a5
+    chain:
+    - 原件
+    - 解析结果
+    - 审核记录
+  owner: 运维中心指定负责人
+  approver: 运维中心指定负责人
+  reviewer: 运维中心指定负责人
+  applies_to:
+    device_class:
+    - 电源设备
+    model: 不适用
+    firmware: 不适用
+    region: S-E
+  effective_date: 2026-03-01
+  last_verified: 2026-09-15
+  valid_days: 365
+  status_changed_at: 2026-09-15
+  access:
+    level: 内部
+    customer_related: false
+    contains_pii: false
+  supersedes: []
+  conflicts_with: []
+  params: []
+- id: KB-RPT-0005
+  version: 评估集v1
+  title: 复盘　基带板卡故障（rp-0005）
+  content_type: 案例与复盘
+  status: 有效
+  risk: 一般
+  evidence_status: 已核实
+  verifications:
+  - date: 2026-09-15
+    source: originals/report_rp-0005.txt
+    conclusion: 核实通过
+  source:
+    system: 复盘报告目录
+    path: originals/report_rp-0005.txt
+    sha256: 0a898d7b3d24290603b63794338a4dd164f84f461d559c1b79baf53d81b00043
+    body_sha256: c5607160ed7fcc57f1e2813e72b44b1ee3b27013c3ce85eaf07a93bad4f6fe15
+    chain:
+    - 原件
+    - 解析结果
+    - 审核记录
+  owner: 运维中心指定负责人
+  approver: 运维中心指定负责人
+  reviewer: 运维中心指定负责人
+  applies_to:
+    device_class:
+    - 基站主设备
+    model: 不适用
+    firmware: 不适用
+    region: S-E
+  effective_date: 2026-03-01
+  last_verified: 2026-09-15
+  valid_days: 365
+  status_changed_at: 2026-09-15
+  access:
+    level: 内部
+    customer_related: false
+    contains_pii: false
+  supersedes: []
+  conflicts_with: []
+  params: []
+- id: KB-RPT-0006
+  version: 评估集v1
+  title: 复盘　配置变更错误（rp-0006）
+  content_type: 案例与复盘
+  status: 有效
+  risk: 一般
+  evidence_status: 已核实
+  verifications:
+  - date: 2026-09-15
+    source: originals/report_rp-0006.txt
+    conclusion: 核实通过
+  source:
+    system: 复盘报告目录
+    path: originals/report_rp-0006.txt
+    sha256: 1afb80f305ae74065dbdf19ee7ae79cd1a857f6c4bdaad617fce5aac91383f40
+    body_sha256: 510d25161e935f4c40055fed8e8d89d77b3c0f323ecc29b8f240d8f704c4f09b
+    chain:
+    - 原件
+    - 解析结果
+    - 审核记录
+  owner: 运维中心指定负责人
+  approver: 运维中心指定负责人
+  reviewer: 运维中心指定负责人
+  applies_to:
+    device_class:
+    - 基站主设备
+    model: 不适用
+    firmware: 不适用
+    region: S-E
+  effective_date: 2026-03-01
+  last_verified: 2026-09-15
+  valid_days: 365
+  status_changed_at: 2026-09-15
+  access:
+    level: 内部
+    customer_related: false
+    contains_pii: false
+  supersedes: []
+  conflicts_with: []
+  params: []
+- id: KB-RPT-0007
+  version: 评估集v1
+  title: 复盘　电源模块故障（rp-0007）
+  content_type: 案例与复盘
+  status: 有效
+  risk: 一般
+  evidence_status: 已核实
+  verifications:
+  - date: 2026-09-15
+    source: originals/report_rp-0007.txt
+    conclusion: 核实通过
+  source:
+    system: 复盘报告目录
+    path: originals/report_rp-0007.txt
+    sha256: 96c97abbdd25dba9aca58ed07f013819da6aaabba22bee4e97eb41f520f4ac9f
+    body_sha256: 833a19636756dde1ef65e6903cba52f59f894c449e02735105c41f2a48028f97
+    chain:
+    - 原件
+    - 解析结果
+    - 审核记录
+  owner: 运维中心指定负责人
+  approver: 运维中心指定负责人
+  reviewer: 运维中心指定负责人
+  applies_to:
+    device_class:
+    - 电源设备
+    model: 不适用
+    firmware: 不适用
+    region: S-E
+  effective_date: 2026-03-01
+  last_verified: 2026-09-15
+  valid_days: 365
+  status_changed_at: 2026-09-15
+  access:
+    level: 内部
+    customer_related: false
+    contains_pii: false
+  supersedes: []
+  conflicts_with: []
+  params: []
+- id: KB-RPT-0008
+  version: 评估集v1
+  title: 复盘　光缆中断（rp-0008）
+  content_type: 案例与复盘
+  status: 有效
+  risk: 一般
+  evidence_status: 已核实
+  verifications:
+  - date: 2026-09-15
+    source: originals/report_rp-0008.txt
+    conclusion: 核实通过
+  source:
+    system: 复盘报告目录
+    path: originals/report_rp-0008.txt
+    sha256: 5215a65022b06667cfaa3b9e6c6e99be40b7cbe38c07ceb482294c774b39d3e9
+    body_sha256: dbc8ab3310b83adf2a5ed3b9db62cef2c5e67a138bff7e35ccce1f08778da63d
+    chain:
+    - 原件
+    - 解析结果
+    - 审核记录
+  owner: 运维中心指定负责人
+  approver: 运维中心指定负责人
+  reviewer: 运维中心指定负责人
+  applies_to:
+    device_class:
+    - 其他设备
+    model: 不适用
+    firmware: 不适用
+    region: S-E
+  effective_date: 2026-03-01
+  last_verified: 2026-09-15
+  valid_days: 365
+  status_changed_at: 2026-09-15
+  access:
+    level: 内部
+    customer_related: false
+    contains_pii: false
+  supersedes: []
+  conflicts_with: []
+  params: []
+- id: KB-RPT-0009
+  version: 评估集v1
+  title: 复盘　空调故障致高温（rp-0009）
+  content_type: 案例与复盘
+  status: 有效
+  risk: 一般
+  evidence_status: 已核实
+  verifications:
+  - date: 2026-09-15
+    source: originals/report_rp-0009.txt
+    conclusion: 核实通过
+  source:
+    system: 复盘报告目录
+    path: originals/report_rp-0009.txt
+    sha256: f259d5de53bf7ce2353011f20524f292b2317b971ede86203d19a037d5674ba4
+    body_sha256: 780c551a8203d0d973c7dede44c4ce086e2491a63580b17de2d54e848b14f466
+    chain:
+    - 原件
+    - 解析结果
+    - 审核记录
+  owner: 运维中心指定负责人
+  approver: 运维中心指定负责人
+  reviewer: 运维中心指定负责人
+  applies_to:
+    device_class:
+    - 其他设备
+    model: 不适用
+    firmware: 不适用
+    region: S-E
+  effective_date: 2026-03-01
+  last_verified: 2026-09-15
+  valid_days: 365
+  status_changed_at: 2026-09-15
+  access:
+    level: 内部
+    customer_related: false
+    contains_pii: false
+  supersedes: []
+  conflicts_with: []
+  params: []
+- id: KB-RPT-0010
+  version: 评估集v1
+  title: 复盘　停电后蓄电池耗尽（rp-0010）
+  content_type: 案例与复盘
+  status: 有效
+  risk: 一般
+  evidence_status: 已核实
+  verifications:
+  - date: 2026-09-15
+    source: originals/report_rp-0010.txt
+    conclusion: 核实通过
+  source:
+    system: 复盘报告目录
+    path: originals/report_rp-0010.txt
+    sha256: add34f693dd54ae60016adf6098715c23f9e151e4e0b052a18af48b57196f7b5
+    body_sha256: 7fc3ec87a52198e54ce8006a855f9577ac9b87ba8d7519e1f8928e643f744216
+    chain:
+    - 原件
+    - 解析结果
+    - 审核记录
+  owner: 运维中心指定负责人
+  approver: 运维中心指定负责人
+  reviewer: 运维中心指定负责人
+  applies_to:
+    device_class:
+    - 电源设备
+    model: 不适用
+    firmware: 不适用
+    region: S-E
+  effective_date: 2026-03-01
+  last_verified: 2026-09-15
+  valid_days: 365
+  status_changed_at: 2026-09-15
+  access:
+    level: 内部
+    customer_related: false
+    contains_pii: false
+  supersedes: []
+  conflicts_with: []
+  params: []
+- id: KB-RPT-0011
+  version: 评估集v1
+  title: 复盘　基带板卡故障（rp-0011）
+  content_type: 案例与复盘
+  status: 有效
+  risk: 一般
+  evidence_status: 已核实
+  verifications:
+  - date: 2026-09-15
+    source: originals/report_rp-0011.txt
+    conclusion: 核实通过
+  source:
+    system: 复盘报告目录
+    path: originals/report_rp-0011.txt
+    sha256: 7cf5d6b86ac7f810685a22420dd1373e1b7e54cf0a00e03bf26709a3585faa2e
+    body_sha256: e30f769aa4ec16fe9f79e32704029c8095c5ab0f79d9c396e15b2c3308f22f9a
+    chain:
+    - 原件
+    - 解析结果
+    - 审核记录
+  owner: 运维中心指定负责人
+  approver: 运维中心指定负责人
+  reviewer: 运维中心指定负责人
+  applies_to:
+    device_class:
+    - 基站主设备
+    model: 不适用
+    firmware: 不适用
+    region: S-E
+  effective_date: 2026-03-01
+  last_verified: 2026-09-15
+  valid_days: 365
+  status_changed_at: 2026-09-15
+  access:
+    level: 内部
+    customer_related: false
+    contains_pii: false
+  supersedes: []
+  conflicts_with: []
+  params: []
+- id: KB-RPT-0012
+  version: 评估集v1
+  title: 复盘　配置变更错误（rp-0012）
+  content_type: 案例与复盘
+  status: 有效
+  risk: 一般
+  evidence_status: 已核实
+  verifications:
+  - date: 2026-09-15
+    source: originals/report_rp-0012.txt
+    conclusion: 核实通过
+  source:
+    system: 复盘报告目录
+    path: originals/report_rp-0012.txt
+    sha256: 11b4b561db357da1eb6344294388462ffc1742cfc1622c8e5792d21830164cf7
+    body_sha256: f5825d183f6489c2ee1e86f5d21849f5ab8af9edf03f12c167baa69f40df7e6d
+    chain:
+    - 原件
+    - 解析结果
+    - 审核记录
+  owner: 运维中心指定负责人
+  approver: 运维中心指定负责人
+  reviewer: 运维中心指定负责人
+  applies_to:
+    device_class:
+    - 基站主设备
+    model: 不适用
+    firmware: 不适用
+    region: S-E
+  effective_date: 2026-03-01
+  last_verified: 2026-09-15
+  valid_days: 365
+  status_changed_at: 2026-09-15
+  access:
+    level: 内部
+    customer_related: false
+    contains_pii: false
+  supersedes: []
+  conflicts_with: []
+  params: []
+- id: KB-RPT-0013
+  version: 评估集v1
+  title: 复盘　电源模块故障（rp-0013）
+  content_type: 案例与复盘
+  status: 有效
+  risk: 一般
+  evidence_status: 已核实
+  verifications:
+  - date: 2026-09-15
+    source: originals/report_rp-0013.txt
+    conclusion: 核实通过
+  source:
+    system: 复盘报告目录
+    path: originals/report_rp-0013.txt
+    sha256: ff1357d6395318d4e3fde5551d57e5adf5e49e7a8d71fb5bedc867de085cef86
+    body_sha256: ecff8c0b39b7ea84d5d9a88a55a14c62a46b3bd4615f159d4c9d080bedec2bbe
+    chain:
+    - 原件
+    - 解析结果
+    - 审核记录
+  owner: 运维中心指定负责人
+  approver: 运维中心指定负责人
+  reviewer: 运维中心指定负责人
+  applies_to:
+    device_class:
+    - 电源设备
+    model: 不适用
+    firmware: 不适用
+    region: S-E
+  effective_date: 2026-03-01
+  last_verified: 2026-09-15
+  valid_days: 365
+  status_changed_at: 2026-09-15
+  access:
+    level: 内部
+    customer_related: false
+    contains_pii: false
+  supersedes: []
+  conflicts_with: []
+  params: []
+- id: KB-RPT-0014
+  version: 评估集v1
+  title: 复盘　光缆中断（rp-0014）
+  content_type: 案例与复盘
+  status: 有效
+  risk: 一般
+  evidence_status: 已核实
+  verifications:
+  - date: 2026-09-15
+    source: originals/report_rp-0014.txt
+    conclusion: 核实通过
+  source:
+    system: 复盘报告目录
+    path: originals/report_rp-0014.txt
+    sha256: dde3d497db078ed6f26f1fa057fd6ce40c6609617aba6640a119515646dd4783
+    body_sha256: ac9620e50b9cd0289f18218ebdd6fed4b288fedff775370694652c1e985d923c
+    chain:
+    - 原件
+    - 解析结果
+    - 审核记录
+  owner: 运维中心指定负责人
+  approver: 运维中心指定负责人
+  reviewer: 运维中心指定负责人
+  applies_to:
+    device_class:
+    - 其他设备
+    model: 不适用
+    firmware: 不适用
+    region: S-E
+  effective_date: 2026-03-01
+  last_verified: 2026-09-15
+  valid_days: 365
+  status_changed_at: 2026-09-15
+  access:
+    level: 内部
+    customer_related: false
+    contains_pii: false
+  supersedes: []
+  conflicts_with: []
+  params: []
+- id: KB-RPT-0015
+  version: 评估集v1
+  title: 复盘　空调故障致高温（rp-0015）
+  content_type: 案例与复盘
+  status: 有效
+  risk: 一般
+  evidence_status: 已核实
+  verifications:
+  - date: 2026-09-15
+    source: originals/report_rp-0015.txt
+    conclusion: 核实通过
+  source:
+    system: 复盘报告目录
+    path: originals/report_rp-0015.txt
+    sha256: 9058678f8dd8acb89115265f8e8ced8c6b4ef207328108e98a744c2e6670ae2d
+    body_sha256: 164e867f033aa52f78281e8a3eb51ee2e033252069aa16a8bc4c4d65cdba7fcc
+    chain:
+    - 原件
+    - 解析结果
+    - 审核记录
+  owner: 运维中心指定负责人
+  approver: 运维中心指定负责人
+  reviewer: 运维中心指定负责人
+  applies_to:
+    device_class:
+    - 其他设备
+    model: 不适用
+    firmware: 不适用
+    region: S-E
+  effective_date: 2026-03-01
+  last_verified: 2026-09-15
+  valid_days: 365
+  status_changed_at: 2026-09-15
+  access:
+    level: 内部
+    customer_related: false
+    contains_pii: false
+  supersedes: []
+  conflicts_with: []
+  params: []
+- id: KB-RPT-0016
+  version: 评估集v1
+  title: 复盘　停电后蓄电池耗尽（rp-0016）
+  content_type: 案例与复盘
+  status: 有效
+  risk: 一般
+  evidence_status: 已核实
+  verifications:
+  - date: 2026-09-15
+    source: originals/report_rp-0016.txt
+    conclusion: 核实通过
+  source:
+    system: 复盘报告目录
+    path: originals/report_rp-0016.txt
+    sha256: bcc81809c34dadec77bb460f309824b67981414d807f856401e3a9dff922fcad
+    body_sha256: 0d1ff7c7de8aecd855487534111cad406f6fd34fb715fe9a486c68cae96a2f4c
+    chain:
+    - 原件
+    - 解析结果
+    - 审核记录
+  owner: 运维中心指定负责人
+  approver: 运维中心指定负责人
+  reviewer: 运维中心指定负责人
+  applies_to:
+    device_class:
+    - 电源设备
+    model: 不适用
+    firmware: 不适用
+    region: S-E
+  effective_date: 2026-03-01
+  last_verified: 2026-09-15
+  valid_days: 365
+  status_changed_at: 2026-09-15
+  access:
+    level: 内部
+    customer_related: false
+    contains_pii: false
+  supersedes: []
+  conflicts_with: []
+  params: []
+- id: KB-RPT-0017
+  version: 评估集v1
+  title: 复盘　基带板卡故障（rp-0017）
+  content_type: 案例与复盘
+  status: 有效
+  risk: 一般
+  evidence_status: 已核实
+  verifications:
+  - date: 2026-09-15
+    source: originals/report_rp-0017.txt
+    conclusion: 核实通过
+  source:
+    system: 复盘报告目录
+    path: originals/report_rp-0017.txt
+    sha256: f723f67faaf8814e551f9d900e6ae4e51d300b2d8db6f3763f700fc0bc1453d0
+    body_sha256: b12370bd3b2804217e44aa0f7e23115c03a3b02938162a4ecad8f0f36992cefe
+    chain:
+    - 原件
+    - 解析结果
+    - 审核记录
+  owner: 运维中心指定负责人
+  approver: 运维中心指定负责人
+  reviewer: 运维中心指定负责人
+  applies_to:
+    device_class:
+    - 基站主设备
+    model: 不适用
+    firmware: 不适用
+    region: S-E
+  effective_date: 2026-03-01
+  last_verified: 2026-09-15
+  valid_days: 365
+  status_changed_at: 2026-09-15
+  access:
+    level: 内部
+    customer_related: false
+    contains_pii: false
+  supersedes: []
+  conflicts_with: []
+  params: []
+- id: KB-RPT-0018
+  version: 评估集v1
+  title: 复盘　配置变更错误（rp-0018）
+  content_type: 案例与复盘
+  status: 有效
+  risk: 一般
+  evidence_status: 已核实
+  verifications:
+  - date: 2026-09-15
+    source: originals/report_rp-0018.txt
+    conclusion: 核实通过
+  source:
+    system: 复盘报告目录
+    path: originals/report_rp-0018.txt
+    sha256: b6946267d090e670bb904a5916059d7d3fa95229cd89fd46b5ac1338344191f4
+    body_sha256: 93bc51f300302a88586b7bacd5e89cc30e69700a41efd0b95bbeab6f7f32fd40
+    chain:
+    - 原件
+    - 解析结果
+    - 审核记录
+  owner: 运维中心指定负责人
+  approver: 运维中心指定负责人
+  reviewer: 运维中心指定负责人
+  applies_to:
+    device_class:
+    - 基站主设备
+    model: 不适用
+    firmware: 不适用
+    region: S-E
+  effective_date: 2026-03-01
+  last_verified: 2026-09-15
+  valid_days: 365
+  status_changed_at: 2026-09-15
+  access:
+    level: 内部
+    customer_related: false
+    contains_pii: false
+  supersedes: []
+  conflicts_with: []
+  params: []
+- id: KB-RPT-0019
+  version: 评估集v1
+  title: 复盘　电源模块故障（rp-0019）
+  content_type: 案例与复盘
+  status: 有效
+  risk: 一般
+  evidence_status: 已核实
+  verifications:
+  - date: 2026-09-15
+    source: originals/report_rp-0019.txt
+    conclusion: 核实通过
+  source:
+    system: 复盘报告目录
+    path: originals/report_rp-0019.txt
+    sha256: 7df4e4a7cc6f2569f07f154b6c0575283454e90c035d28d94ad2dfff73e266eb
+    body_sha256: ddd85f14a49acdabf9136be94f0f834bf2418ea26d1837e783a81edf636efa30
+    chain:
+    - 原件
+    - 解析结果
+    - 审核记录
+  owner: 运维中心指定负责人
+  approver: 运维中心指定负责人
+  reviewer: 运维中心指定负责人
+  applies_to:
+    device_class:
+    - 电源设备
+    model: 不适用
+    firmware: 不适用
+    region: S-E
+  effective_date: 2026-03-01
+  last_verified: 2026-09-15
+  valid_days: 365
+  status_changed_at: 2026-09-15
+  access:
+    level: 内部
+    customer_related: false
+    contains_pii: false
+  supersedes: []
+  conflicts_with: []
+  params: []
+- id: KB-RPT-0020
+  version: 评估集v1
+  title: 复盘　光缆中断（rp-0020）
+  content_type: 案例与复盘
+  status: 有效
+  risk: 一般
+  evidence_status: 已核实
+  verifications:
+  - date: 2026-09-15
+    source: originals/report_rp-0020.txt
+    conclusion: 核实通过
+  source:
+    system: 复盘报告目录
+    path: originals/report_rp-0020.txt
+    sha256: f14904a046cfb822899473262654d9b8a5f64de517bf2a112af7c25472712565
+    body_sha256: 112224a11c3deede3c8e75d29671b8a313c485e68a64cbb68384db2c92cc0ea3
+    chain:
+    - 原件
+    - 解析结果
+    - 审核记录
+  owner: 运维中心指定负责人
+  approver: 运维中心指定负责人
+  reviewer: 运维中心指定负责人
+  applies_to:
+    device_class:
+    - 其他设备
+    model: 不适用
+    firmware: 不适用
+    region: S-E
+  effective_date: 2026-03-01
+  last_verified: 2026-09-15
+  valid_days: 365
+  status_changed_at: 2026-09-15
+  access:
+    level: 内部
+    customer_related: false
+    contains_pii: false
+  supersedes: []
+  conflicts_with: []
+  params: []

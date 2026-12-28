@@ -1,0 +1,20 @@
+- 'no': CF-001
+  key: 型号A|蓄电池电压低|转人工门限
+  ids:
+  - KB-DOC-0001
+  - KB-DOC-0007
+  difference: 46.0V与45.0V
+  likely_cause: 待向厂商澄清
+  judge: 运维中心指定负责人
+  result: null
+  due: 2026-12-18
+- 'no': CF-001
+  key: 型号B|蓄电池电压低|转人工门限
+  ids:
+  - KB-DOC-0001
+  - KB-DOC-0007
+  difference: 46.0V与45.0V
+  likely_cause: 待向厂商澄清
+  judge: 运维中心指定负责人
+  result: null
+  due: 2026-12-18

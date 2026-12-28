@@ -1,0 +1,306 @@
+- id: KB-DOC-0001
+  path: originals/manual_v1_01.txt
+  access_level: 内部
+  body: '【合成资料，非任何厂商手册】电源设备维护手册V1　蓄电池电压低处置
+
+    适用软件版本>=2.0,<3.5。转人工门限为46.0V，达到门限后转人工处理。
+
+    '
+- id: KB-DOC-0002
+  path: originals/manual_v1_02.txt
+  access_level: 内部
+  body: '【合成资料，非任何厂商手册】电源设备维护手册V1　机房高温处置
+
+    适用软件版本>=2.0,<3.5。告警门限为35℃，达到门限后转人工处理。
+
+    '
+- id: KB-DOC-0003
+  path: originals/manual_v1_03.txt
+  access_level: 内部
+  body: '【合成资料，非任何厂商手册】电源设备维护手册V1　整流模块故障处置
+
+    适用软件版本>=2.0,<3.5。复位次数上限为2次，达到门限后转人工处理。
+
+    '
+- id: KB-DOC-0004
+  path: originals/manual_v1_04.txt
+  access_level: 内部
+  body: '【合成资料，非任何厂商手册】电源设备维护手册V1　市电中断处置
+
+    适用软件版本>=2.0,<3.5。续航告知门限为60min，达到门限后转人工处理。
+
+    '
+- id: KB-DOC-0005
+  path: originals/manual_v1_05.txt
+  access_level: 内部
+  body: '【合成资料，非任何厂商手册】电源设备维护手册V1　接地电阻超标处置
+
+    适用软件版本>=2.0,<3.5。告警门限为4.0Ω，达到门限后转人工处理。
+
+    '
+- id: KB-DOC-0006
+  path: originals/manual_v1_06.txt
+  access_level: 内部
+  body: '【合成资料，非任何厂商手册】电源设备维护手册V1　风扇故障处置
+
+    适用软件版本>=2.0,<3.5。告警门限为1200rpm，达到门限后转人工处理。
+
+    '
+- id: KB-DOC-0007
+  path: originals/manual_v2_01.txt
+  access_level: 内部
+  body: '【合成资料，非任何厂商手册】电源设备维护手册V2　蓄电池电压低处置
+
+    适用软件版本>=3.0,<4.0。转人工门限为45.0V，达到门限后转人工处理。
+
+    '
+- id: KB-DOC-0008
+  path: originals/manual_v2_02.txt
+  access_level: 内部
+  body: '【合成资料，非任何厂商手册】电源设备维护手册V2　机房高温处置
+
+    适用软件版本>=3.0,<4.0。告警门限为35℃，达到门限后转人工处理。
+
+    '
+- id: KB-DOC-0009
+  path: originals/manual_v2_03.txt
+  access_level: 内部
+  body: '【合成资料，非任何厂商手册】电源设备维护手册V2　整流模块故障处置
+
+    适用软件版本>=3.0,<4.0。复位次数上限为2次，达到门限后转人工处理。
+
+    '
+- id: KB-DOC-0010
+  path: originals/manual_v2_04.txt
+  access_level: 内部
+  body: '【合成资料，非任何厂商手册】电源设备维护手册V2　市电中断处置
+
+    适用软件版本>=3.0,<4.0。续航告知门限为60min，达到门限后转人工处理。
+
+    '
+- id: KB-DOC-0011
+  path: originals/manual_v2_05.txt
+  access_level: 内部
+  body: '【合成资料，非任何厂商手册】电源设备维护手册V2　接地电阻超标处置
+
+    适用软件版本>=3.0,<4.0。告警门限为4.0Ω，达到门限后转人工处理。
+
+    '
+- id: KB-DOC-0012
+  path: originals/manual_v2_06.txt
+  access_level: 内部
+  body: '【合成资料，非任何厂商手册】电源设备维护手册V2　风扇故障处置
+
+    适用软件版本>=3.0,<4.0。告警门限为1200rpm，达到门限后转人工处理。
+
+    '
+- id: KB-RPT-0001
+  path: originals/report_rp-0001.txt
+  access_level: 内部
+  body: '【合成数据】复盘rp-0001　起因：电源模块故障
+
+    经过：整流模块2#故障告警；直流输出电压低；基站退服（BBU断链）；告警清除，业务恢复；整流模块2#故障告警，基站退服（BBU断链）；外场到站，开始排查；更换整流模块，直流电压恢复
+
+    '
+- id: KB-RPT-0002
+  path: originals/report_rp-0002.txt
+  access_level: 内部
+  body: '【合成数据】复盘rp-0002　起因：光缆中断
+
+    经过：线路侧光口LOS；传输链路中断；基站退服（S1断链）；告警清除，业务恢复；线路侧光口LOS，基站退服（S1断链）；外场到站，开始排查；光缆熔接修复，链路恢复
+
+    '
+- id: KB-RPT-0003
+  path: originals/report_rp-0003.txt
+  access_level: 内部
+  body: '【合成数据】复盘rp-0003　起因：空调故障致高温
+
+    经过：空调高压告警；机房温度高；BBU高温告警；小区降功率运行；告警清除，业务恢复；空调高压告警，小区降功率运行；外场到站，开始排查；更换空调压缩机，温度回落
+
+    '
+- id: KB-RPT-0004
+  path: originals/report_rp-0004.txt
+  access_level: 内部
+  body: '【合成数据】复盘rp-0004　起因：停电后蓄电池耗尽
+
+    经过：市电停电；蓄电池放电；电池低压保护；基站退服（失电）；告警清除，业务恢复；市电停电，基站退服（失电）；外场到站，开始排查；油机接入，市电恢复后复电
+
+    '
+- id: KB-RPT-0005
+  path: originals/report_rp-0005.txt
+  access_level: 内部
+  body: '【合成数据】复盘rp-0005　起因：基带板卡故障
+
+    经过：基带板故障告警；小区退服；告警清除，业务恢复；基带板故障告警，小区退服；外场到站，开始排查；更换基带板，小区恢复
+
+    '
+- id: KB-RPT-0006
+  path: originals/report_rp-0006.txt
+  access_level: 内部
+  body: '【合成数据】复盘rp-0006　起因：配置变更错误
+
+    经过：小区参数异常告警；小区退服；告警清除，业务恢复；小区参数异常告警，小区退服；外场到站，开始排查；回退配置，小区恢复
+
+    '
+- id: KB-RPT-0007
+  path: originals/report_rp-0007.txt
+  access_level: 内部
+  body: '【合成数据】复盘rp-0007　起因：电源模块故障
+
+    经过：整流模块2#故障告警；直流输出电压低；基站退服（BBU断链）；告警清除，业务恢复；整流模块2#故障告警，基站退服（BBU断链）；外场到站，开始排查；更换整流模块，直流电压恢复
+
+    '
+- id: KB-RPT-0008
+  path: originals/report_rp-0008.txt
+  access_level: 内部
+  body: '【合成数据】复盘rp-0008　起因：光缆中断
+
+    经过：线路侧光口LOS；传输链路中断；基站退服（S1断链）；告警清除，业务恢复；线路侧光口LOS，基站退服（S1断链）；外场到站，开始排查；光缆熔接修复，链路恢复
+
+    '
+- id: KB-RPT-0009
+  path: originals/report_rp-0009.txt
+  access_level: 内部
+  body: '【合成数据】复盘rp-0009　起因：空调故障致高温
+
+    经过：空调高压告警；机房温度高；BBU高温告警；小区降功率运行；告警清除，业务恢复；空调高压告警，小区降功率运行；外场到站，开始排查；更换空调压缩机，温度回落
+
+    '
+- id: KB-RPT-0010
+  path: originals/report_rp-0010.txt
+  access_level: 内部
+  body: '【合成数据】复盘rp-0010　起因：停电后蓄电池耗尽
+
+    经过：市电停电；蓄电池放电；电池低压保护；基站退服（失电）；告警清除，业务恢复；市电停电，基站退服（失电）；外场到站，开始排查；油机接入，市电恢复后复电
+
+    '
+- id: KB-RPT-0011
+  path: originals/report_rp-0011.txt
+  access_level: 内部
+  body: '【合成数据】复盘rp-0011　起因：基带板卡故障
+
+    经过：基带板故障告警；小区退服；告警清除，业务恢复；基带板故障告警，小区退服；外场到站，开始排查；更换基带板，小区恢复
+
+    '
+- id: KB-RPT-0012
+  path: originals/report_rp-0012.txt
+  access_level: 内部
+  body: '【合成数据】复盘rp-0012　起因：配置变更错误
+
+    经过：小区参数异常告警；小区退服；告警清除，业务恢复；小区参数异常告警，小区退服；外场到站，开始排查；回退配置，小区恢复
+
+    '
+- id: KB-RPT-0013
+  path: originals/report_rp-0013.txt
+  access_level: 内部
+  body: '【合成数据】复盘rp-0013　起因：电源模块故障
+
+    经过：整流模块2#故障告警；直流输出电压低；基站退服（BBU断链）；告警清除，业务恢复；整流模块2#故障告警，基站退服（BBU断链）；外场到站，开始排查；更换整流模块，直流电压恢复
+
+    '
+- id: KB-RPT-0014
+  path: originals/report_rp-0014.txt
+  access_level: 内部
+  body: '【合成数据】复盘rp-0014　起因：光缆中断
+
+    经过：线路侧光口LOS；传输链路中断；基站退服（S1断链）；告警清除，业务恢复；线路侧光口LOS，基站退服（S1断链）；外场到站，开始排查；光缆熔接修复，链路恢复
+
+    '
+- id: KB-RPT-0015
+  path: originals/report_rp-0015.txt
+  access_level: 内部
+  body: '【合成数据】复盘rp-0015　起因：空调故障致高温
+
+    经过：空调高压告警；机房温度高；BBU高温告警；小区降功率运行；告警清除，业务恢复；空调高压告警，小区降功率运行；外场到站，开始排查；更换空调压缩机，温度回落
+
+    '
+- id: KB-RPT-0016
+  path: originals/report_rp-0016.txt
+  access_level: 内部
+  body: '【合成数据】复盘rp-0016　起因：停电后蓄电池耗尽
+
+    经过：市电停电；蓄电池放电；电池低压保护；基站退服（失电）；告警清除，业务恢复；市电停电，基站退服（失电）；外场到站，开始排查；油机接入，市电恢复后复电
+
+    '
+- id: KB-RPT-0017
+  path: originals/report_rp-0017.txt
+  access_level: 内部
+  body: '【合成数据】复盘rp-0017　起因：基带板卡故障
+
+    经过：基带板故障告警；小区退服；告警清除，业务恢复；基带板故障告警，小区退服；外场到站，开始排查；更换基带板，小区恢复
+
+    '
+- id: KB-RPT-0018
+  path: originals/report_rp-0018.txt
+  access_level: 内部
+  body: '【合成数据】复盘rp-0018　起因：配置变更错误
+
+    经过：小区参数异常告警；小区退服；告警清除，业务恢复；小区参数异常告警，小区退服；外场到站，开始排查；回退配置，小区恢复
+
+    '
+- id: KB-RPT-0019
+  path: originals/report_rp-0019.txt
+  access_level: 内部
+  body: '【合成数据】复盘rp-0019　起因：电源模块故障
+
+    经过：整流模块2#故障告警；直流输出电压低；基站退服（BBU断链）；告警清除，业务恢复；整流模块2#故障告警，基站退服（BBU断链）；外场到站，开始排查；更换整流模块，直流电压恢复
+
+    '
+- id: KB-RPT-0020
+  path: originals/report_rp-0020.txt
+  access_level: 内部
+  body: '【合成数据】复盘rp-0020　起因：光缆中断
+
+    经过：线路侧光口LOS；传输链路中断；基站退服（S1断链）；告警清除，业务恢复；线路侧光口LOS，基站退服（S1断链）；外场到站，开始排查；光缆熔接修复，链路恢复
+
+    '
+- id: KB-EXP-0001
+  path: originals/clue_01.txt
+  access_level: 内部
+  body: '【合成数据】值班核对次序
+
+    观察与依据：先看备件预留记录，再看到库状态。
+
+    持有人：Alice
+
+    '
+- id: KB-EXP-0002
+  path: originals/clue_02.txt
+  access_level: 内部
+  body: '【合成数据】老站续航不足　站点甲
+
+    观察与依据：市电中断后该站较早退服，Bob本人处理过；观察时间未记录。
+
+    持有人：Bob
+
+    '
+- id: KB-EXP-0003
+  path: originals/clue_03.txt
+  access_level: 内部
+  body: '【合成数据】老站续航不足　站点乙
+
+    观察与依据：转述自外场班组长，Bob未亲历。
+
+    持有人：Bob
+
+    '
+- id: KB-EXP-0004
+  path: originals/clue_04.txt
+  access_level: 内部
+  body: '【合成数据】老站续航不足　站点丙
+
+    观察与依据：蓄电池已更换，原说法不再成立。
+
+    持有人：Bob
+
+    '
+- id: KB-EXP-0005
+  path: originals/clue_05.txt
+  access_level: 内部
+  body: '【合成数据】整流模块复位技巧
+
+    观察与依据：外场语音笔记转写：可先断开负载再复位。未经核实。
+
+    持有人：外场班组
+
+    '
