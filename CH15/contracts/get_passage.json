@@ -1,0 +1,35 @@
+{
+  "name": "get_passage",
+  "version": "1.0.0",
+  "purpose": "按引用句柄读取片段全文",
+  "category": "read",
+  "input_schema": {
+    "type": "object",
+    "properties": {
+      "handle": {
+        "type": "string",
+        "minLength": 16,
+        "maxLength": 200
+      }
+    },
+    "required": [
+      "handle"
+    ],
+    "additionalProperties": false
+  },
+  "output_fields": [
+    "text",
+    "doc_version"
+  ],
+  "errors": [
+    "invalid_params",
+    "not_found",
+    "forbidden",
+    "transient",
+    "permanent"
+  ],
+  "side_effects": "无",
+  "timeout_ms": 5000,
+  "required_scope": "docs:read",
+  "handle": "由服务器签发，绑定调用者"
+}

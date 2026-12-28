@@ -1,4 +1,8 @@
 def run_saga(steps, state):
+    if state.get("status") in {"completed", "已补偿"}:
+        return state
+    if "failed_at" in state:
+        return compensate(steps, state)
     done = state.setdefault("done", [])
     for name, forward, _ in steps:
         if name in done:
@@ -11,7 +15,7 @@ def run_saga(steps, state):
             return compensate(steps, state)
     state["status"] = "completed"
     return state
-
+ 
 def compensate(steps, state, retries=2):
     undone = state.setdefault("compensated", [])
     todo = [s for s in reversed(steps)

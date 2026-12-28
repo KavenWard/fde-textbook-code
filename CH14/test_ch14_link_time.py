@@ -74,3 +74,11 @@ def test_link_metrics_example():
     assert round(rejected_nil_ok / nil, 3) == 0.933
     assert round((linked_total - linked_ok) / linked_total, 3) == 0.038
     assert rejected_total - rejected_nil_ok == 10      # 应链接却被拒识
+
+
+def test_lowercase_site_mentions_are_detected():
+    """表14-27“编号被改写”：大小写混用的写法应能检出并归一。"""
+    from er_link import link_sites
+    out = link_sites("e521站告警，hz-s-w-0007机房断电", {"HZ-S-E-0521", "HZ-S-W-0007"})
+    assert [(r["canonical"], r["status"]) for r in out] == [
+        ("HZ-S-E-0521", "linked"), ("HZ-S-W-0007", "linked")]

@@ -15,7 +15,8 @@ Companion code for *AI Forward Deployed Engineering*, organized by textbook chap
 | [CH12](CH12/) | Knowledge registries, verification, conflicts, retrieval visibility, and maintenance | [Chapter notes](CH12/README.md) |
 | [CH13](CH13/) | Chunking, filtered hybrid retrieval, citation checks, refusal, and retrieval evaluation | [Chapter notes](CH13/README.md) |
 | [CH14](CH14/) | Entity resolution, time normalization, event processing, routing, and evidence checks | [Chapter notes](CH14/README.md) |
-| [CH16](CH16/) | Agent loops, gates, parallel tasks, retries, approvals, state machines, and sagas | `test_*.py` |
+| [CH15](CH15/) | Tool contracts, idempotency, MCP servers, authorization, description pinning, and tool tests | [Chapter notes](CH15/README.md) |
+| [CH16](CH16/) | Agent loops, gates, parallel tasks, retries, approvals, state machines, and sagas | [Chapter notes](CH16/README.md) |
 | [CH23](CH23/) | Statistical power, estimator simulations, interrupted time series, and exercise calculations | [Script guide](CH23/README.txt) |
 | [CH24](CH24/scripts/) | Adoption metrics, reliance, autonomy levels, rollout gates, and process improvement | [Chapter notes](CH24/scripts/README.md) |
 
@@ -148,6 +149,16 @@ Run the following in `CH14` or `CH16`:
 
 ```sh
 python -m pytest .
+```
+
+### Chapter 15
+
+Chapter 15 pins its own dependencies, including the MCP Python SDK.
+
+```sh
+cd CH15
+python -m pip install -r requirements.txt
+python -m pytest -q .
 ```
 
 ### Chapter 23

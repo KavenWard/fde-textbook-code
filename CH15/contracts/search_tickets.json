@@ -1,0 +1,51 @@
+{
+  "name": "search_tickets",
+  "version": "1.0.0",
+  "purpose": "按状态和站点检索工单",
+  "category": "read",
+  "input_schema": {
+    "type": "object",
+    "properties": {
+      "status": {
+        "type": "string",
+        "enum": [
+          "open",
+          "closed"
+        ]
+      },
+      "site": {
+        "type": "string",
+        "maxLength": 20
+      },
+      "limit": {
+        "type": "integer",
+        "minimum": 1,
+        "maximum": 20
+      },
+      "cursor": {
+        "type": "string",
+        "maxLength": 200
+      }
+    },
+    "required": [
+      "status"
+    ],
+    "additionalProperties": false
+  },
+  "output_fields": [
+    "items",
+    "next_cursor"
+  ],
+  "errors": [
+    "invalid_params",
+    "not_found",
+    "forbidden",
+    "transient",
+    "permanent"
+  ],
+  "side_effects": "无",
+  "timeout_ms": 5000,
+  "required_scope": "tickets:read",
+  "max_page_size": 20,
+  "cursor_bound_to": "caller"
+}

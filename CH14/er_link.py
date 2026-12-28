@@ -2,7 +2,7 @@
 import re
 from er_normalize import normalize_site
 
-SITE = re.compile(r"(?<![A-Za-z0-9])(?:HZ-S-[EW]-\d{4}|[EW]\d{1,4}|(?:东区|西区)\d{1,4}站)(?![A-Za-z0-9])")
+SITE = re.compile(r"(?<![A-Za-z0-9])(?:HZ-S-[EW]-\d{4}|[EW]\d{1,4}|(?:东区|西区)\d{1,4}站)(?![A-Za-z0-9])", re.IGNORECASE)
 CLUE_SITE = ("站", "机房")            # 示意：邻近出现这些词，倾向是站点
 CLUE_OTHER = ("型号", "板卡", "设备")  # 示意：邻近出现这些词，倾向是设备型号
 
@@ -16,7 +16,7 @@ def link_sites(text: str, register: set, window: int = 6):
         right = re.split(r"[，。；：、\s]", text[e:e + window])[0]
         ctx = left + right
         status, key = "linked", normalize_site(raw)
-        if re.fullmatch(r"[EW]\d{1,4}", raw):          # 短写法同时可能是型号
+        if re.fullmatch(r"[EW]\d{1,4}", raw, re.I):          # 短写法同时可能是型号
             site, other = any(w in ctx for w in CLUE_SITE), any(w in ctx for w in CLUE_OTHER)
             if other and not site:
                 status, key = "not_site", None

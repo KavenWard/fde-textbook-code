@@ -1,16 +1,16 @@
 """多步串联的整体成功率：独立假设与任务难度不均的对比（示意）"""
-
-
+ 
+ 
 def chain_success(p, n):
     """各步独立且单步成功率均为p时，n步串联的整体成功率"""
     return p ** n
-
-
+ 
+ 
 def mixed_chain_success(q, p_easy, p_hard, n):
-    """比例q的任务较容易，其余较难；同一任务内各步成功率相同"""
+    """比例q的任务较容易，其余较难；给定难度后各步独立、成功率相同"""
     return q * p_easy ** n + (1 - q) * p_hard ** n
-
-
+ 
+ 
 if __name__ == "__main__":
     for p in (0.90, 0.95, 0.99):
         print(p, [round(chain_success(p, n), 3) for n in (5, 10, 20)])

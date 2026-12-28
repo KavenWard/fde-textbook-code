@@ -1,0 +1,25 @@
+{
+  "name": "add_ticket_note",
+  "version": "1.0.0",
+  "purpose": "给已存在的工单追加一条备注，不修改工单的其他字段",
+  "category": "write",
+  "input_schema": {
+    "type": "object",
+    "properties": {
+      "ticket_id": {"type": "string", "pattern": "^TT-[0-9]{10}$"},
+      "text": {"type": "string", "minLength": 1, "maxLength": 500},
+      "idempotency_key": {"type": "string", "minLength": 16, "maxLength": 64}
+    },
+    "required": ["ticket_id", "text", "idempotency_key"],
+    "additionalProperties": false
+  },
+  "output_fields": ["note_id", "created_at"],
+  "errors": ["invalid_params", "not_found", "forbidden",
+             "conflict", "transient", "permanent"],
+  "side_effects": "在该工单下新增一条备注记录",
+  "idempotent_by": "idempotency_key",
+  "idempotency_window_hours": 24,
+  "timeout_ms": 5000,
+  "required_scope": "tickets:note",
+  "state_precondition": "工单状态不是closed"
+}

@@ -1,0 +1,34 @@
+{
+  "name": "search_manuals",
+  "version": "1.0.0",
+  "purpose": "检索手册，返回片段、引用句柄和文档版本",
+  "category": "read",
+  "input_schema": {
+    "type": "object",
+    "properties": {
+      "query": {
+        "type": "string",
+        "minLength": 2,
+        "maxLength": 100
+      }
+    },
+    "required": [
+      "query"
+    ],
+    "additionalProperties": false
+  },
+  "output_fields": [
+    "hits"
+  ],
+  "errors": [
+    "invalid_params",
+    "not_found",
+    "forbidden",
+    "transient",
+    "permanent"
+  ],
+  "side_effects": "无",
+  "timeout_ms": 5000,
+  "required_scope": "docs:read",
+  "max_results": 5
+}

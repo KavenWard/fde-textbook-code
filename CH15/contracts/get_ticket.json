@@ -1,0 +1,34 @@
+{
+  "name": "get_ticket",
+  "version": "1.0.0",
+  "purpose": "按工单编号读取状态和数据截止时间",
+  "category": "read",
+  "input_schema": {
+    "type": "object",
+    "properties": {
+      "ticket_id": {
+        "type": "string",
+        "pattern": "^TT-[0-9]{10}$"
+      }
+    },
+    "required": [
+      "ticket_id"
+    ],
+    "additionalProperties": false
+  },
+  "output_fields": [
+    "ticket_id",
+    "status",
+    "as_of"
+  ],
+  "errors": [
+    "invalid_params",
+    "not_found",
+    "forbidden",
+    "transient",
+    "permanent"
+  ],
+  "side_effects": "无",
+  "timeout_ms": 5000,
+  "required_scope": "tickets:read"
+}
