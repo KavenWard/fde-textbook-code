@@ -1,3 +1,4 @@
+# 正文代码块14-9
 from datetime import timedelta
 
 def merge_intervals(ivs):
@@ -11,7 +12,8 @@ def merge_intervals(ivs):
     return out
 
 def net_duration(start, end, waits):
-    """总时长扣除等待区间；等待区间先裁剪到[start, end)内，再合并，避免重复扣除。"""
+    """总时长扣除等待区间；先裁剪到[start, end)内，再合并，避免重复扣除。"""
+    if end < start or any(e < s for s, e in waits): raise ValueError("区间终点早于起点")
     clipped = [(max(s, start), min(e, end))
                for s, e in waits if s < end and e > start]
     waited = sum((e - s for s, e in merge_intervals(clipped)), timedelta())

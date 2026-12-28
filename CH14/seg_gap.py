@@ -1,3 +1,4 @@
+# 正文代码块14-8
 def segment_by_gap(times, gap):
     """times升序；相邻间隔不超过gap（静默间隔）的归入同一序列。"""
     groups = []

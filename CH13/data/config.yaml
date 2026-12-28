@@ -1,0 +1,9 @@
+# 合成实验配置。阈值由tools在开发集上标定前为示意值
+today: "2026-12-01"
+chunk: {rule: by-section, version: c1}
+lexical: {tokenizer: bigram+identifier, k1: 1.2, b: 0.75}
+index: {type: exact-scan}
+embed: {model: stand-in-hash-bigram, dim: 512}
+holdout_docs: [RP-HOLDOUT-01]
+min_score: 0.12        # 稠密相似度下限（示意，仅对替身嵌入成立）
+context_budget: 1500   # 证据字符预算（示意，代替词元预算）

@@ -1,7 +1,8 @@
+# 正文代码块14-4
 import re
 from er_normalize import normalize_site
 
-SITE = re.compile(r"(?<![A-Za-z0-9])(?:HZ-S-[EW]-\d{4}|[EW]\d{1,4}|(?:东区|西区)\d{1,4}站)(?!\d)")
+SITE = re.compile(r"(?<![A-Za-z0-9])(?:HZ-S-[EW]-\d{4}|[EW]\d{1,4}|(?:东区|西区)\d{1,4}站)(?![A-Za-z0-9])")
 CLUE_SITE = ("站", "机房")            # 示意：邻近出现这些词，倾向是站点
 CLUE_OTHER = ("型号", "板卡", "设备")  # 示意：邻近出现这些词，倾向是设备型号
 

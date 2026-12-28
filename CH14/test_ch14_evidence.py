@@ -1,5 +1,3 @@
-import sys
-sys.path.insert(0, "/home/claude/ch14")
 from evidence_check import check_evidence, digest
 from claim_check import check_claim
 from evidence_capture import capture
@@ -41,17 +39,19 @@ def test_empty_span_rejected():
 
 def test_claim_rules():
     st = mk(); ev = capture(st, "DOC1", 0, 20, "c1")
-    rec = {"kind": "record"}
+    rec = {"id": "c1", "kind": "fact"}
     assert check_claim(rec, [], st, {"internal"}) == ["no_evidence"]
     assert check_claim(rec, [ev], st, {"internal"}) == []
-    inf = {"kind": "inference"}
+    inf = {"id": "c1", "kind": "inference"}
     assert check_claim(inf, [ev], st, {"internal"}) == ["no_independent"]
     ev2 = dict(ev, role="independent")
     assert check_claim(inf, [ev2], st, {"internal"}) == []
+    assert "kind" in check_claim({"id": "c1", "kind": "guess"}, [ev], st, {"internal"})
+    assert check_claim({"id": "c2", "kind": "fact"}, [ev], st, {"internal"}) == ["claim"]
 
 def test_derived():
     st = mk(); ev = capture(st, "DOC1", 0, 20, "c1")
-    d = {"kind": "derived", "op": "sum", "value": 6.5}
+    d = {"id": "c1", "kind": "derived", "op": "sum", "value": 6.5}
     assert check_claim(d, [ev], st, {"internal"}, inputs=[2.5, 4.0]) == []
     assert check_claim(d, [ev], st, {"internal"}, inputs=[2.5, 4.5]) == ["recompute"]
     assert check_claim(dict(d, op="avg"), [ev], st, {"internal"}, [1]) == ["recompute"]
@@ -60,8 +60,8 @@ def test_wilson_and_metrics():
     lo, hi = wilson(18, 20)
     assert round(lo, 2) == 0.70 and round(hi, 2) == 0.97
     assert wilson(0, 0) == (0.0, 1.0)
-    claims = ([{"evs": [1], "bad": [], "sup": True}] * 35
-              + [{"evs": [1], "bad": [], "sup": False}] * 2
+    claims = ([{"evs": [1], "bad": [], "sup": "支持"}] * 35
+              + [{"evs": [1], "bad": [], "sup": "不支持"}] * 2
               + [{"evs": [1], "bad": ["version"], "sup": None}] * 4
               + [{"evs": [], "bad": ["no_evidence"], "sup": None}] * 3)
     m = evidence_metrics(claims)

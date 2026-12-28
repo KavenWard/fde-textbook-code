@@ -13,7 +13,8 @@ Companion code for *AI Forward Deployed Engineering*, organized by textbook chap
 | [CH10](CH10/) | Controlled database queries, read-only execution, auditing, and adversarial evaluation | `hezhong_ops/query/` |
 | [CH11](CH11/) | Document parsing, OCR, structured extraction, evidence validation, and review routing | [Chapter notes](CH11/README.md) |
 | [CH12](CH12/) | Knowledge registries, verification, conflicts, retrieval visibility, and maintenance | [Chapter notes](CH12/README.md) |
-| [CH14](CH14/) | Entity resolution, time normalization, event processing, routing, and evidence checks | `test_ch14_*.py` |
+| [CH13](CH13/) | Chunking, filtered hybrid retrieval, citation checks, refusal, and retrieval evaluation | [Chapter notes](CH13/README.md) |
+| [CH14](CH14/) | Entity resolution, time normalization, event processing, routing, and evidence checks | [Chapter notes](CH14/README.md) |
 | [CH16](CH16/) | Agent loops, gates, parallel tasks, retries, approvals, state machines, and sagas | `test_*.py` |
 | [CH23](CH23/) | Statistical power, estimator simulations, interrupted time series, and exercise calculations | [Script guide](CH23/README.txt) |
 | [CH24](CH24/scripts/) | Adoption metrics, reliance, autonomy levels, rollout gates, and process improvement | [Chapter notes](CH24/scripts/README.md) |
@@ -128,7 +129,20 @@ python -m hezhong_ops.docs.registry
 
 The bundled `data/` directory contains synthetic knowledge records and source documents. Additional modules cover `scan`, `conflicts`, `reconcile`, `gaps`, `ingest`, and `metrics`. The scripts use a fictional reference date of 2026-12-01; see the [chapter notes](CH12/README.md) for date overrides and regeneration with `hezhong_ops.docs.build`.
 
+### Chapter 13
+
+```sh
+cd CH13
+python -m pip install -r requirements.txt
+python -m pytest -q tests
+python -m hezhong_ops.retrieval.run_eval
+```
+
+Embedding and generation are offline stand-ins, so the reported metrics only show that the scripts run. See the [chapter notes](CH13/README.md).
+
 ### Chapters 14 and 16
+
+In `CH14`, `python synth.py` followed by `python report.py` produces a sample evidence-linked review draft from synthetic data. `python eval_gold.py` scores the chapter's linking and resolution code against the constructed annotation sets in `CH14/data/gold/`.
 
 Run the following in `CH14` or `CH16`:
 

@@ -1,0 +1,10 @@
+# 合成登记表。label为访问标签，conflict_group对应第12章登记的冲突组
+- {doc_id: KB-MAN-01, version: V1.0, scope: [型号A, 型号B], status: 冲突待裁定, label: 内部, evidence_status: 已核实, high_risk: true, effective_date: "2026-03-01", valid_until: "2027-03-01", requires_quote: true, conflict_group: CF-001, conflict_key: ALM-0417}
+- {doc_id: KB-MAN-02, version: V1.0, scope: [型号A], status: 冲突待裁定, label: 内部, evidence_status: 已核实, high_risk: true, effective_date: "2026-03-01", valid_until: "2027-03-01", requires_quote: true, conflict_group: CF-001, conflict_key: ALM-0417}
+- {doc_id: KB-MAN-03, version: V1.0, scope: [型号C], status: 已被取代, label: 内部, evidence_status: 已核实, high_risk: true, effective_date: "2025-01-01", valid_until: "2027-03-01", requires_quote: true}
+- {doc_id: KB-MAN-04, version: V2.0, scope: [型号C], status: 有效, label: 内部, evidence_status: 已核实, high_risk: true, effective_date: "2026-06-01", valid_until: "2027-06-01", requires_quote: true}
+- {doc_id: KB-MAN-05, version: V1.0, scope: [型号D], status: 有效, label: 内部, evidence_status: 已核实, high_risk: true, effective_date: "2026-01-01", valid_until: "2027-01-31", requires_quote: true}
+- {doc_id: KB-MAN-06, version: V1.0, scope: [型号E], status: 有效, label: 受限, evidence_status: 已核实, high_risk: true, effective_date: "2026-01-01", valid_until: "2027-06-01", requires_quote: true}
+- {doc_id: KB-MAN-07, version: V1.0, scope: [型号F], status: 已撤回, label: 内部, evidence_status: 已核实, high_risk: true, effective_date: "2025-01-01", valid_until: "2027-01-01"}
+- {doc_id: KB-EXP-01, version: V1.0, scope: [型号A], status: 待核实, label: 内部, evidence_status: 单一来源、待核, high_risk: false, valid_until: "2027-03-01"}
+- {doc_id: KB-EXP-02, version: V1.0, scope: [型号C], status: 待核实, label: 内部, evidence_status: 单一来源、待核, high_risk: true, valid_until: "2027-03-01"}

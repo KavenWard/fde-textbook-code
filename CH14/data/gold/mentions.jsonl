@@ -1,0 +1,60 @@
+{"doc_id": "M001", "split": "dev", "text": "E89于2026-02-21 22:39出现告警，随后到站处理。", "mentions": [{"raw": "E89", "span": [0, 3], "canonical": "HZ-S-E-0089", "status": "linked"}]}
+{"doc_id": "M002", "split": "dev", "text": "记录中提到E89，上下文没有其他信息。", "mentions": [{"raw": "E89", "span": [5, 8], "canonical": null, "status": "ambiguous"}]}
+{"doc_id": "M003", "split": "dev", "text": "东区521站于2026-02-24 09:28出现告警，随后到站处理。", "mentions": [{"raw": "东区521站", "span": [0, 6], "canonical": "HZ-S-E-0521", "status": "linked"}]}
+{"doc_id": "M004", "split": "dev", "text": "抄录时写成了站点e521，实为同一机房。", "mentions": [{"raw": "e521", "span": [8, 12], "canonical": "HZ-S-E-0521", "status": "linked"}]}
+{"doc_id": "M005", "split": "dev", "text": "HZ-S-E-0322于2026-03-25 06:57出现告警，随后到站处理。", "mentions": [{"raw": "HZ-S-E-0322", "span": [0, 11], "canonical": "HZ-S-E-0322", "status": "linked"}]}
+{"doc_id": "M006", "split": "dev", "text": "更换的设备型号为E322，与原型号一致。", "mentions": [{"raw": "E322", "span": [8, 12], "canonical": null, "status": "not_site"}]}
+{"doc_id": "M007", "split": "dev", "text": "东区749站于2026-02-17 22:37出现告警，随后到站处理。", "mentions": [{"raw": "东区749站", "span": [0, 6], "canonical": "HZ-S-E-0749", "status": "linked"}]}
+{"doc_id": "M008", "split": "dev", "text": "转派单写的站点是HZ-S-E-9749，台账中查不到。", "mentions": [{"raw": "HZ-S-E-9749", "span": [8, 19], "canonical": null, "status": "not_in_register"}]}
+{"doc_id": "M009", "split": "dev", "text": "东区474站于2026-02-04 02:31出现告警，随后到站处理。", "mentions": [{"raw": "东区474站", "span": [0, 6], "canonical": "HZ-S-E-0474", "status": "linked"}]}
+{"doc_id": "M010", "split": "dev", "text": "巡检发现E474机房空调停机。", "mentions": [{"raw": "E474", "span": [4, 8], "canonical": "HZ-S-E-0474", "status": "linked"}]}
+{"doc_id": "M011", "split": "dev", "text": "东区705站于2026-05-14 14:11出现告警，随后到站处理。", "mentions": [{"raw": "东区705站", "span": [0, 6], "canonical": "HZ-S-E-0705", "status": "linked"}]}
+{"doc_id": "M012", "split": "dev", "text": "记录中提到E705，上下文没有其他信息。", "mentions": [{"raw": "E705", "span": [5, 9], "canonical": null, "status": "ambiguous"}]}
+{"doc_id": "M013", "split": "dev", "text": "E329于2026-04-15 03:25出现告警，随后到站处理。", "mentions": [{"raw": "E329", "span": [0, 4], "canonical": "HZ-S-E-0329", "status": "linked"}]}
+{"doc_id": "M014", "split": "dev", "text": "抄录时写成了站点e329，实为同一机房。", "mentions": [{"raw": "e329", "span": [8, 12], "canonical": "HZ-S-E-0329", "status": "linked"}]}
+{"doc_id": "M015", "split": "dev", "text": "东区570站于2026-01-12 09:00出现告警，随后到站处理。", "mentions": [{"raw": "东区570站", "span": [0, 6], "canonical": "HZ-S-E-0570", "status": "linked"}]}
+{"doc_id": "M016", "split": "dev", "text": "更换的设备型号为E570，与原型号一致。", "mentions": [{"raw": "E570", "span": [8, 12], "canonical": null, "status": "not_site"}]}
+{"doc_id": "M017", "split": "dev", "text": "东区523站于2026-03-09 16:08出现告警，随后到站处理。", "mentions": [{"raw": "东区523站", "span": [0, 6], "canonical": "HZ-S-E-0523", "status": "linked"}]}
+{"doc_id": "M018", "split": "dev", "text": "转派单写的站点是HZ-S-E-9523，台账中查不到。", "mentions": [{"raw": "HZ-S-E-9523", "span": [8, 19], "canonical": null, "status": "not_in_register"}]}
+{"doc_id": "M019", "split": "dev", "text": "E369于2026-03-18 01:21出现告警，随后到站处理。", "mentions": [{"raw": "E369", "span": [0, 4], "canonical": "HZ-S-E-0369", "status": "linked"}]}
+{"doc_id": "M020", "split": "dev", "text": "巡检发现E369机房空调停机。", "mentions": [{"raw": "E369", "span": [4, 8], "canonical": "HZ-S-E-0369", "status": "linked"}]}
+{"doc_id": "M021", "split": "dev", "text": "E91于2026-03-13 23:33出现告警，随后到站处理。", "mentions": [{"raw": "E91", "span": [0, 3], "canonical": "HZ-S-E-0091", "status": "linked"}]}
+{"doc_id": "M022", "split": "dev", "text": "记录中提到E91，上下文没有其他信息。", "mentions": [{"raw": "E91", "span": [5, 8], "canonical": null, "status": "ambiguous"}]}
+{"doc_id": "M023", "split": "dev", "text": "HZ-S-E-0690于2026-05-13 18:08出现告警，随后到站处理。", "mentions": [{"raw": "HZ-S-E-0690", "span": [0, 11], "canonical": "HZ-S-E-0690", "status": "linked"}]}
+{"doc_id": "M024", "split": "dev", "text": "抄录时写成了站点e690，实为同一机房。", "mentions": [{"raw": "e690", "span": [8, 12], "canonical": "HZ-S-E-0690", "status": "linked"}]}
+{"doc_id": "M025", "split": "dev", "text": "东区251站于2026-03-24 21:07出现告警，随后到站处理。", "mentions": [{"raw": "东区251站", "span": [0, 6], "canonical": "HZ-S-E-0251", "status": "linked"}]}
+{"doc_id": "M026", "split": "dev", "text": "更换的设备型号为E251，与原型号一致。", "mentions": [{"raw": "E251", "span": [8, 12], "canonical": null, "status": "not_site"}]}
+{"doc_id": "M027", "split": "dev", "text": "E595于2026-02-16 11:31出现告警，随后到站处理。", "mentions": [{"raw": "E595", "span": [0, 4], "canonical": "HZ-S-E-0595", "status": "linked"}]}
+{"doc_id": "M028", "split": "dev", "text": "转派单写的站点是HZ-S-E-9595，台账中查不到。", "mentions": [{"raw": "HZ-S-E-9595", "span": [8, 19], "canonical": null, "status": "not_in_register"}]}
+{"doc_id": "M029", "split": "dev", "text": "HZ-S-E-0529于2026-03-24 11:51出现告警，随后到站处理。", "mentions": [{"raw": "HZ-S-E-0529", "span": [0, 11], "canonical": "HZ-S-E-0529", "status": "linked"}]}
+{"doc_id": "M030", "split": "dev", "text": "巡检发现E529机房空调停机。", "mentions": [{"raw": "E529", "span": [4, 8], "canonical": "HZ-S-E-0529", "status": "linked"}]}
+{"doc_id": "M031", "split": "dev", "text": "E716于2026-01-25 04:36出现告警，随后到站处理。", "mentions": [{"raw": "E716", "span": [0, 4], "canonical": "HZ-S-E-0716", "status": "linked"}]}
+{"doc_id": "M032", "split": "dev", "text": "记录中提到E716，上下文没有其他信息。", "mentions": [{"raw": "E716", "span": [5, 9], "canonical": null, "status": "ambiguous"}]}
+{"doc_id": "M033", "split": "dev", "text": "东区92站于2026-02-14 18:27出现告警，随后到站处理。", "mentions": [{"raw": "东区92站", "span": [0, 5], "canonical": "HZ-S-E-0092", "status": "linked"}]}
+{"doc_id": "M034", "split": "dev", "text": "抄录时写成了站点e92，实为同一机房。", "mentions": [{"raw": "e92", "span": [8, 11], "canonical": "HZ-S-E-0092", "status": "linked"}]}
+{"doc_id": "M035", "split": "dev", "text": "东区329站于2026-02-16 01:40出现告警，随后到站处理。", "mentions": [{"raw": "东区329站", "span": [0, 6], "canonical": "HZ-S-E-0329", "status": "linked"}]}
+{"doc_id": "M036", "split": "dev", "text": "更换的设备型号为E329，与原型号一致。", "mentions": [{"raw": "E329", "span": [8, 12], "canonical": null, "status": "not_site"}]}
+{"doc_id": "M037", "split": "dev", "text": "E774于2026-03-19 00:15出现告警，随后到站处理。", "mentions": [{"raw": "E774", "span": [0, 4], "canonical": "HZ-S-E-0774", "status": "linked"}]}
+{"doc_id": "M038", "split": "dev", "text": "转派单写的站点是HZ-S-E-9774，台账中查不到。", "mentions": [{"raw": "HZ-S-E-9774", "span": [8, 19], "canonical": null, "status": "not_in_register"}]}
+{"doc_id": "M039", "split": "dev", "text": "东区720站于2026-03-28 06:08出现告警，随后到站处理。", "mentions": [{"raw": "东区720站", "span": [0, 6], "canonical": "HZ-S-E-0720", "status": "linked"}]}
+{"doc_id": "M040", "split": "dev", "text": "巡检发现E720机房空调停机。", "mentions": [{"raw": "E720", "span": [4, 8], "canonical": "HZ-S-E-0720", "status": "linked"}]}
+{"doc_id": "M041", "split": "holdout", "text": "HZ-S-E-0643于2026-08-17 23:23出现告警，随后到站处理。", "mentions": [{"raw": "HZ-S-E-0643", "span": [0, 11], "canonical": "HZ-S-E-0643", "status": "linked"}]}
+{"doc_id": "M042", "split": "holdout", "text": "记录中提到E643，上下文没有其他信息。", "mentions": [{"raw": "E643", "span": [5, 9], "canonical": null, "status": "ambiguous"}]}
+{"doc_id": "M043", "split": "holdout", "text": "E737于2026-08-05 03:43出现告警，随后到站处理。", "mentions": [{"raw": "E737", "span": [0, 4], "canonical": "HZ-S-E-0737", "status": "linked"}]}
+{"doc_id": "M044", "split": "holdout", "text": "抄录时写成了站点e737，实为同一机房。", "mentions": [{"raw": "e737", "span": [8, 12], "canonical": "HZ-S-E-0737", "status": "linked"}]}
+{"doc_id": "M045", "split": "holdout", "text": "东区381站于2026-07-28 17:35出现告警，随后到站处理。", "mentions": [{"raw": "东区381站", "span": [0, 6], "canonical": "HZ-S-E-0381", "status": "linked"}]}
+{"doc_id": "M046", "split": "holdout", "text": "更换的设备型号为E381，与原型号一致。", "mentions": [{"raw": "E381", "span": [8, 12], "canonical": null, "status": "not_site"}]}
+{"doc_id": "M047", "split": "holdout", "text": "东区569站于2026-06-30 04:03出现告警，随后到站处理。", "mentions": [{"raw": "东区569站", "span": [0, 6], "canonical": "HZ-S-E-0569", "status": "linked"}]}
+{"doc_id": "M048", "split": "holdout", "text": "转派单写的站点是HZ-S-E-9569，台账中查不到。", "mentions": [{"raw": "HZ-S-E-9569", "span": [8, 19], "canonical": null, "status": "not_in_register"}]}
+{"doc_id": "M049", "split": "holdout", "text": "E458于2026-08-11 20:07出现告警，随后到站处理。", "mentions": [{"raw": "E458", "span": [0, 4], "canonical": "HZ-S-E-0458", "status": "linked"}]}
+{"doc_id": "M050", "split": "holdout", "text": "巡检发现E458机房空调停机。", "mentions": [{"raw": "E458", "span": [4, 8], "canonical": "HZ-S-E-0458", "status": "linked"}]}
+{"doc_id": "M051", "split": "holdout", "text": "东区530站于2026-06-14 16:01出现告警，随后到站处理。", "mentions": [{"raw": "东区530站", "span": [0, 6], "canonical": "HZ-S-E-0530", "status": "linked"}]}
+{"doc_id": "M052", "split": "holdout", "text": "记录中提到E530，上下文没有其他信息。", "mentions": [{"raw": "E530", "span": [5, 9], "canonical": null, "status": "ambiguous"}]}
+{"doc_id": "M053", "split": "holdout", "text": "E741于2026-06-13 12:41出现告警，随后到站处理。", "mentions": [{"raw": "E741", "span": [0, 4], "canonical": "HZ-S-E-0741", "status": "linked"}]}
+{"doc_id": "M054", "split": "holdout", "text": "抄录时写成了站点e741，实为同一机房。", "mentions": [{"raw": "e741", "span": [8, 12], "canonical": "HZ-S-E-0741", "status": "linked"}]}
+{"doc_id": "M055", "split": "holdout", "text": "东区544站于2026-07-20 20:24出现告警，随后到站处理。", "mentions": [{"raw": "东区544站", "span": [0, 6], "canonical": "HZ-S-E-0544", "status": "linked"}]}
+{"doc_id": "M056", "split": "holdout", "text": "更换的设备型号为E544，与原型号一致。", "mentions": [{"raw": "E544", "span": [8, 12], "canonical": null, "status": "not_site"}]}
+{"doc_id": "M057", "split": "holdout", "text": "HZ-S-E-0651于2026-08-19 09:46出现告警，随后到站处理。", "mentions": [{"raw": "HZ-S-E-0651", "span": [0, 11], "canonical": "HZ-S-E-0651", "status": "linked"}]}
+{"doc_id": "M058", "split": "holdout", "text": "转派单写的站点是HZ-S-E-9651，台账中查不到。", "mentions": [{"raw": "HZ-S-E-9651", "span": [8, 19], "canonical": null, "status": "not_in_register"}]}
+{"doc_id": "M059", "split": "holdout", "text": "HZ-S-E-0798于2026-07-05 21:00出现告警，随后到站处理。", "mentions": [{"raw": "HZ-S-E-0798", "span": [0, 11], "canonical": "HZ-S-E-0798", "status": "linked"}]}
+{"doc_id": "M060", "split": "holdout", "text": "巡检发现E798机房空调停机。", "mentions": [{"raw": "E798", "span": [4, 8], "canonical": "HZ-S-E-0798", "status": "linked"}]}

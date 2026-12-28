@@ -1,0 +1,2 @@
+# Keep reproducible gold fixtures identical to the generator on every platform.
+/CH14/data/gold/* text eol=lf

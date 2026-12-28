@@ -1,10 +1,12 @@
+# 正文代码块14-7
 from datetime import timedelta
 
 def pair_alarms(events, flap_gap=timedelta(minutes=5)):
     """events按时间升序，元素为（时刻，对象，类型，动作），动作为raise或clear。
-    返回告警段列表和统计；没有起点的恢复只登记，不丢弃。"""
-    segs, cur, stats = [], {}, {"orphan_clear": 0}
+    返回告警段列表和统计；没有起点的恢复保留在异常记录中。"""
+    segs, cur, stats = [], {}, {"orphan_clear": 0, "orphan_events": []}
     for t, obj, typ, act in events:
+        if act not in {"raise", "clear"}: raise ValueError("未知告警动作")
         key = (obj, typ)
         seg = cur.get(key)
         if act == "raise":
@@ -21,4 +23,5 @@ def pair_alarms(events, flap_gap=timedelta(minutes=5)):
             seg["end"] = t                              # 正常恢复
         else:
             stats["orphan_clear"] += 1
+            stats["orphan_events"].append((t, obj, typ, act))
     return segs, stats

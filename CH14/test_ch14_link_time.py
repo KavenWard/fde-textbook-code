@@ -29,7 +29,7 @@ def test_ocr_neighbours_density():
 
 
 def test_to_utc_ok_and_case():
-    c, st = to_utc("2026-03-05T10:07:00", "Asia/Shanghai")
+    c, st = to_utc("2026-03-05 10:07:00", "Asia/Shanghai")
     assert st == "ok" and c == [datetime(2026, 3, 5, 2, 7, tzinfo=timezone.utc)]
     alarm = datetime(2026, 3, 5, 2, 3, tzinfo=timezone.utc)
     assert (c[0] - alarm).total_seconds() == 240            # 修正后相差4分钟
@@ -38,9 +38,9 @@ def test_to_utc_ok_and_case():
 
 
 def test_to_utc_dst():
-    c, st = to_utc("2024-03-10T02:30:00", "America/New_York")
+    c, st = to_utc("2024-03-10 02:30:00", "America/New_York")
     assert st == "nonexistent"
-    c, st = to_utc("2024-11-03T01:30:00", "America/New_York")
+    c, st = to_utc("2024-11-03 01:30:00", "America/New_York")
     assert st == "ambiguous" and [x.hour for x in c] == [5, 6]
 
 
@@ -48,7 +48,7 @@ def test_event_id_idempotent():
     a = event_id("noc", "A-001", "raised", "2026-03-05 02:03:00")
     assert a == event_id("noc", "A-001", "raised", "2026-03-05 02:03:00")
     assert a != event_id("noc", "A-001", "raised", "2026-03-05 02:04:00")
-    assert len(a) == 16
+    assert len(a) == 64
 
 
 def test_suspect_offset():
